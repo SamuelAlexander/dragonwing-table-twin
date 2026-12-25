@@ -1,0 +1,121 @@
+{
+ "what": "Diagnosis of the first detector (runs/gates1, code 091b878), not a score. Whole rendered tables at 2.13 px per mm; the groups below use the same tables, and only the decks change.",
+ "the middle of the card (same 24 tables)": {
+  "made-up decks with the corner layout of spatz": {
+   "corners": 449,
+   "right": 0.9955,
+   "wrong": 0.0022
+  },
+  "the same, middle blank": {
+   "corners": 449,
+   "right": 0.6993,
+   "wrong": 0.2895
+  },
+  "the same, middle blank but slivers of pips left beside the corner": {
+   "corners": 449,
+   "right": 0.6347,
+   "wrong": 0.2294
+  },
+  "spatz as published": {
+   "corners": 422,
+   "right": 0.8649,
+   "wrong": 0.1161
+  },
+  "spatz, middle blank": {
+   "corners": 422,
+   "right": 0.7393,
+   "wrong": 0.1943
+  },
+  "spatz without its outline": {
+   "corners": 422,
+   "right": 0.8602,
+   "wrong": 0.1161
+  },
+  "made-up decks with an outline": {
+   "corners": 449,
+   "right": 0.9933,
+   "wrong": 0.0022
+  },
+  "spatz, middle blank, number narrowed": {
+   "corners": 422,
+   "right": 0.7986,
+   "wrong": 0.1754
+  },
+  "spatz, middle blank, number in Arimo Regular": {
+   "corners": 422,
+   "right": 0.6706,
+   "wrong": 0.2156
+  }
+ },
+ "the corner itself (same 40 tables, own middle)": {
+  "Arimo Bold, narrowed": {
+   "corners": 927,
+   "right": 0.9924,
+   "wrong": 0.0054
+  },
+  "Arimo Regular, narrowed": {
+   "corners": 926,
+   "right": 0.9914,
+   "wrong": 0.0054
+  },
+  "Arimo Bold, full width": {
+   "corners": 926,
+   "right": 0.9914,
+   "wrong": 0.0054
+  },
+  "Arimo Regular, full width": {
+   "corners": 926,
+   "right": 0.9914,
+   "wrong": 0.0054
+  },
+  "the last one, suit sign at 65 %": {
+   "corners": 933,
+   "right": 0.9571,
+   "wrong": 0.0279
+  },
+  "the last one, suit sign at 150 % (touches the number)": {
+   "corners": 918,
+   "right": 0.9641,
+   "wrong": 0.0087
+  },
+  "corner layout of spatz": {
+   "corners": 813,
+   "right": 0.9902,
+   "wrong": 0.0037
+  },
+  "corner layout of knoll": {
+   "corners": 814,
+   "right": 0.9914,
+   "wrong": 0.0025
+  }
+ },
+ "the camera (same 40 tables)": {
+  "training fonts, from above": {
+   "corners": 839,
+   "right": 0.994,
+   "wrong": 0.0024
+  },
+  "training fonts, 40 degrees off vertical": {
+   "corners": 2019,
+   "right": 0.5696,
+   "wrong": 0.0693
+  }
+ },
+ "knoll as published, 200 tables shared with spatz": {
+  "all": {
+   "corners": 2017,
+   "right": 0.9693,
+   "wrong": 0.0174
+  },
+  "turned 15 degrees or more": {
+   "corners": 628,
+   "right": 0.9443,
+   "wrong": 0.0398
+  },
+  "75 to 90 % showing": {
+   "corners": 70,
+   "right": 0.6857,
+   "wrong": 0.0286
+  }
+ }
+}

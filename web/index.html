@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Table Twin</title>
+<link rel="stylesheet" href="app.css">
+<body>
+<!-- One 1920 x 1080 stage, scaled to the window. body[data-mode] is live, alert, rewind or hold. -->
+<main id="stage">
+  <header>
+    <h1 id="title"></h1>
+    <p id="sentence"></p>
+    <div id="chip" class="alert"></div>
+    <p id="pace"></p>
+  </header>
+
+  <section id="camera">
+    <img id="stream" alt="">
+    <svg id="marks"></svg>
+    <div id="live-chip" class="alert"></div>
+    <div id="camera-tag" class="tag"></div>
+  </section>
+
+  <section id="table">
+    <svg id="twin"></svg>
+    <div class="tag">Table twin</div>
+  </section>
+
+  <section id="close">
+    <figure><img id="before" alt=""><figcaption>Before</figcaption><b id="before-words"></b></figure>
+    <figure class="now"><img id="after" alt=""><figcaption>After</figcaption><b id="after-words"></b></figure>
+  </section>
+
+  <p id="note" class="plate"></p>
+  <svg id="timeline" viewBox="0 0 1920 160"></svg>
+  <button id="replay">Replay the last alert <kbd>R</kbd></button>
+  <button id="back">Back to live <kbd>L</kbd></button>
+  <p id="question"></p>
+  <p id="input"></p>
+</main>
+<script type="module" src="app.js"></script>
+</html>

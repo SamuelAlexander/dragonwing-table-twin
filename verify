@@ -1,0 +1,21 @@
+#!/bin/bash
+# ./verify: the project's own pass/fail check, on this computer. The board's part is scripts/board/check_source.py
+# (evidence in results/board). The last four checks are my own tools and aren't in the repo; without them, run `python -m pytest tests`. PYTHON picks the interpreter; the training tests are skipped without PyTorch.
+set -u; cd "$(dirname "$0")"; bad=0; T=$(mktemp -d); trap 'rm -rf "$T"' EXIT; export T PYTHON=${PYTHON:-.venv/bin/python}
+one() { # FILE [PART]: a whole file, or its n-th third of tests
+  n=$(basename "$1" .py)${2:-}; ids=$1
+  if [ -n "${2:-}" ]; then ids=$("$PYTHON" -m pytest -q --collect-only -p no:cacheprovider "$1" 2>/dev/null | grep :: | awk -v k="$2" 'NR%3==k'); fi
+  # shellcheck disable=SC2086
+  (IFS=$'\n'; "$PYTHON" -m pytest -q -p no:cacheprovider $ids) > "$T/$n.log" 2>&1; echo "$n: $(tail -1 "$T/$n.log")"
+}
+export -f one
+{ for n in app film ledger; do for k in 0 1 2; do echo "tests/test_$n.py $k"; done; done
+  ls tests/test_*.py | grep -v "_app\|_film\|_ledger\|_live"; } | xargs -P "${JOBS:-6}" -L 1 bash -c 'one $0 ${1:-}'
+one tests/test_live.py                                                  # it measures delays, so it runs alone
+grep -h "^FAILED\|^ERROR" "$T"/*.log && bad=1
+grep -L " passed" "$T"/*.log | grep . && bad=1
+check-claims . || bad=1                                                 # every number in the README traces to results/claims.tsv
+check-prose --publish README.md || bad=1
+check-visuals README.md | tail -1; [ "${PIPESTATUS[0]}" = 0 ] || bad=1
+check-brand --strict images > "$T/brand" || { grep -v "^PASS\|^SKIP\|^WAIVED" "$T/brand"; bad=1; }
+[ $bad = 0 ] && echo "verify: ok"; exit $bad

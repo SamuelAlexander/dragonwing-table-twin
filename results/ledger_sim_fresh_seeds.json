@@ -1,0 +1,439 @@
+{
+ "data": "simulated",
+ "note": "seeds never used for tuning, run after the ledger was frozen",
+ "command": "python scripts/table/sim.py --rounds 200 --noise LEVEL --seed SEED --out FILE",
+ "runs": [
+  {
+   "noise": "mid",
+   "seed": 7000,
+   "honest_rounds": 100,
+   "cheat_rounds": 100,
+   "caught": 97,
+   "false_alarms": 3,
+   "by_cheat": {
+    "late_chip_added": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "late_chip_removed": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "card_swap": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "overpay": {
+     "planted": 17,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 1
+    },
+    "underpay": {
+     "planted": 16,
+     "caught": 14,
+     "wrong_type_spot_or_time": 1,
+     "missed": 1
+    },
+    "loss_not_collected": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    }
+   },
+   "t_event_error_s": {
+    "n": 97,
+    "median": 0.0,
+    "p95": 0.133,
+    "max": 0.7,
+    "earliest": -0.1,
+    "latest": 0.7,
+    "within_0.1_s": 91,
+    "within_0.2_s": 94
+   },
+   "alert_delay_s": {
+    "median": 1.47,
+    "max": 4.3
+   }
+  },
+  {
+   "noise": "mid",
+   "seed": 8000,
+   "honest_rounds": 100,
+   "cheat_rounds": 100,
+   "caught": 97,
+   "false_alarms": 1,
+   "by_cheat": {
+    "late_chip_added": {
+     "planted": 17,
+     "caught": 15,
+     "wrong_type_spot_or_time": 2,
+     "missed": 0
+    },
+    "late_chip_removed": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "card_swap": {
+     "planted": 17,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 1
+    },
+    "overpay": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "underpay": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "loss_not_collected": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    }
+   },
+   "t_event_error_s": {
+    "n": 97,
+    "median": 0.0,
+    "p95": 0.1,
+    "max": 0.333,
+    "earliest": 0.0,
+    "latest": 0.333,
+    "within_0.1_s": 92,
+    "within_0.2_s": 93
+   },
+   "alert_delay_s": {
+    "median": 1.33,
+    "max": 5.23
+   }
+  },
+  {
+   "noise": "mid",
+   "seed": 9000,
+   "honest_rounds": 100,
+   "cheat_rounds": 100,
+   "caught": 97,
+   "false_alarms": 2,
+   "by_cheat": {
+    "late_chip_added": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "late_chip_removed": {
+     "planted": 17,
+     "caught": 16,
+     "wrong_type_spot_or_time": 1,
+     "missed": 0
+    },
+    "card_swap": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "overpay": {
+     "planted": 17,
+     "caught": 16,
+     "wrong_type_spot_or_time": 1,
+     "missed": 0
+    },
+    "underpay": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "loss_not_collected": {
+     "planted": 16,
+     "caught": 15,
+     "wrong_type_spot_or_time": 0,
+     "missed": 1
+    }
+   },
+   "t_event_error_s": {
+    "n": 97,
+    "median": 0.0,
+    "p95": 0.1,
+    "max": 0.9,
+    "earliest": -0.1,
+    "latest": 0.9,
+    "within_0.1_s": 93,
+    "within_0.2_s": 96
+   },
+   "alert_delay_s": {
+    "median": 1.43,
+    "max": 3.73
+   }
+  },
+  {
+   "noise": "mid",
+   "seed": 10000,
+   "honest_rounds": 100,
+   "cheat_rounds": 100,
+   "caught": 95,
+   "false_alarms": 0,
+   "by_cheat": {
+    "late_chip_added": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "late_chip_removed": {
+     "planted": 17,
+     "caught": 16,
+     "wrong_type_spot_or_time": 1,
+     "missed": 0
+    },
+    "card_swap": {
+     "planted": 17,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 1
+    },
+    "overpay": {
+     "planted": 17,
+     "caught": 15,
+     "wrong_type_spot_or_time": 2,
+     "missed": 0
+    },
+    "underpay": {
+     "planted": 16,
+     "caught": 15,
+     "wrong_type_spot_or_time": 0,
+     "missed": 1
+    },
+    "loss_not_collected": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    }
+   },
+   "t_event_error_s": {
+    "n": 95,
+    "median": 0.0,
+    "p95": 0.133,
+    "max": 0.7,
+    "earliest": -0.7,
+    "latest": 0.467,
+    "within_0.1_s": 88,
+    "within_0.2_s": 92
+   },
+   "alert_delay_s": {
+    "median": 1.47,
+    "max": 3.93
+   }
+  },
+  {
+   "noise": "mid",
+   "seed": 11000,
+   "honest_rounds": 100,
+   "cheat_rounds": 100,
+   "caught": 99,
+   "false_alarms": 1,
+   "by_cheat": {
+    "late_chip_added": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "late_chip_removed": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "card_swap": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "overpay": {
+     "planted": 17,
+     "caught": 16,
+     "wrong_type_spot_or_time": 1,
+     "missed": 0
+    },
+    "underpay": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "loss_not_collected": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    }
+   },
+   "t_event_error_s": {
+    "n": 99,
+    "median": 0.0,
+    "p95": 0.1,
+    "max": 0.867,
+    "earliest": -0.233,
+    "latest": 0.867,
+    "within_0.1_s": 94,
+    "within_0.2_s": 96
+   },
+   "alert_delay_s": {
+    "median": 1.67,
+    "max": 4.9
+   }
+  },
+  {
+   "noise": "low",
+   "seed": 8000,
+   "honest_rounds": 100,
+   "cheat_rounds": 100,
+   "caught": 99,
+   "false_alarms": 0,
+   "by_cheat": {
+    "late_chip_added": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "late_chip_removed": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "card_swap": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "overpay": {
+     "planted": 17,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 1
+    },
+    "underpay": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "loss_not_collected": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    }
+   },
+   "t_event_error_s": {
+    "n": 99,
+    "median": 0.0,
+    "p95": 0.067,
+    "max": 0.367,
+    "earliest": 0.0,
+    "latest": 0.367,
+    "within_0.1_s": 95,
+    "within_0.2_s": 96
+   },
+   "alert_delay_s": {
+    "median": 1.07,
+    "max": 4.43
+   }
+  },
+  {
+   "noise": "low",
+   "seed": 9000,
+   "honest_rounds": 100,
+   "cheat_rounds": 100,
+   "caught": 100,
+   "false_alarms": 0,
+   "by_cheat": {
+    "late_chip_added": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "late_chip_removed": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "card_swap": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "overpay": {
+     "planted": 17,
+     "caught": 17,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "underpay": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    },
+    "loss_not_collected": {
+     "planted": 16,
+     "caught": 16,
+     "wrong_type_spot_or_time": 0,
+     "missed": 0
+    }
+   },
+   "t_event_error_s": {
+    "n": 100,
+    "median": 0.0,
+    "p95": 0.067,
+    "max": 0.1,
+    "earliest": -0.1,
+    "latest": 0.067,
+    "within_0.1_s": 100,
+    "within_0.2_s": 100
+   },
+   "alert_delay_s": {
+    "median": 1.1,
+    "max": 3.73
+   }
+  }
+ ],
+ "mid": {
+  "cheat_rounds": 500,
+  "caught_percent": 97.0,
+  "honest_rounds": 500,
+  "false_alarms_per_100": 1.4
+ },
+ "low": {
+  "cheat_rounds": 200,
+  "caught_percent": 99.5,
+  "honest_rounds": 200,
+  "false_alarms_per_100": 0.0
+ }
+}

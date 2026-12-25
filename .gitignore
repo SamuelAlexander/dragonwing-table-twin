@@ -1,0 +1,14 @@
+.claude/
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# big or licensed data stays in ~/Datasets
+/data/
+datasets/
+# videos and their parts
+/media/
+# contact sheets of other people's photos
+results/gates*/*real*.jpg

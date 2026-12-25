@@ -1,0 +1,11 @@
+# IQ-9075, container qimsdk-python 2.1.0, 24 Dec 2026. UNTRAINED detector table_dry_w8a8.tflite, preview stack reader. Lines kept: results, delegate, errors.
+
+$ python3 scripts/board/check_source.py chain --clip data/film/late_chip_added_0034 --board data/table_dry_w8a8.tflite --stacks data/stack.onnx
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "chain", "clip": "late_chip_added_0034", "frames": 512, "lost": {}, "planted": {"expected_alert": "late_bet", "spot": 1, "t_event": 3.0}, "raised": [{"type": "late_bet", "spot": 1, "t_event": 3.0, "t_raised": 3.966666666666667}], "not_sure": 0}
+ <E> Failed to set powerConfig with error 0x32ce
+
+$ python3 scripts/board/check_source.py chain --clip data/film/honest_0032 --board data/table_dry_w8a8.tflite --stacks data/stack.onnx
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "chain", "clip": "honest_0032", "frames": 473, "lost": {}, "planted": null, "raised": [], "not_sure": 0}
+ <E> Failed to set powerConfig with error 0x32ce

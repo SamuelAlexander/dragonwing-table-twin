@@ -1,0 +1,282 @@
+[
+{
+"id": 0,
+"color": "0x1E9EFFFF",
+"label": "AS"
+},
+{
+"id": 1,
+"color": "0x1E9EFFFF",
+"label": "2S"
+},
+{
+"id": 2,
+"color": "0x1E9EFFFF",
+"label": "3S"
+},
+{
+"id": 3,
+"color": "0x1E9EFFFF",
+"label": "4S"
+},
+{
+"id": 4,
+"color": "0x1E9EFFFF",
+"label": "5S"
+},
+{
+"id": 5,
+"color": "0x1E9EFFFF",
+"label": "6S"
+},
+{
+"id": 6,
+"color": "0x1E9EFFFF",
+"label": "7S"
+},
+{
+"id": 7,
+"color": "0x1E9EFFFF",
+"label": "8S"
+},
+{
+"id": 8,
+"color": "0x1E9EFFFF",
+"label": "9S"
+},
+{
+"id": 9,
+"color": "0x1E9EFFFF",
+"label": "10S"
+},
+{
+"id": 10,
+"color": "0x1E9EFFFF",
+"label": "JS"
+},
+{
+"id": 11,
+"color": "0x1E9EFFFF",
+"label": "QS"
+},
+{
+"id": 12,
+"color": "0x1E9EFFFF",
+"label": "KS"
+},
+{
+"id": 13,
+"color": "0x1E9EFFFF",
+"label": "AH"
+},
+{
+"id": 14,
+"color": "0x1E9EFFFF",
+"label": "2H"
+},
+{
+"id": 15,
+"color": "0x1E9EFFFF",
+"label": "3H"
+},
+{
+"id": 16,
+"color": "0x1E9EFFFF",
+"label": "4H"
+},
+{
+"id": 17,
+"color": "0x1E9EFFFF",
+"label": "5H"
+},
+{
+"id": 18,
+"color": "0x1E9EFFFF",
+"label": "6H"
+},
+{
+"id": 19,
+"color": "0x1E9EFFFF",
+"label": "7H"
+},
+{
+"id": 20,
+"color": "0x1E9EFFFF",
+"label": "8H"
+},
+{
+"id": 21,
+"color": "0x1E9EFFFF",
+"label": "9H"
+},
+{
+"id": 22,
+"color": "0x1E9EFFFF",
+"label": "10H"
+},
+{
+"id": 23,
+"color": "0x1E9EFFFF",
+"label": "JH"
+},
+{
+"id": 24,
+"color": "0x1E9EFFFF",
+"label": "QH"
+},
+{
+"id": 25,
+"color": "0x1E9EFFFF",
+"label": "KH"
+},
+{
+"id": 26,
+"color": "0x1E9EFFFF",
+"label": "AD"
+},
+{
+"id": 27,
+"color": "0x1E9EFFFF",
+"label": "2D"
+},
+{
+"id": 28,
+"color": "0x1E9EFFFF",
+"label": "3D"
+},
+{
+"id": 29,
+"color": "0x1E9EFFFF",
+"label": "4D"
+},
+{
+"id": 30,
+"color": "0x1E9EFFFF",
+"label": "5D"
+},
+{
+"id": 31,
+"color": "0x1E9EFFFF",
+"label": "6D"
+},
+{
+"id": 32,
+"color": "0x1E9EFFFF",
+"label": "7D"
+},
+{
+"id": 33,
+"color": "0x1E9EFFFF",
+"label": "8D"
+},
+{
+"id": 34,
+"color": "0x1E9EFFFF",
+"label": "9D"
+},
+{
+"id": 35,
+"color": "0x1E9EFFFF",
+"label": "10D"
+},
+{
+"id": 36,
+"color": "0x1E9EFFFF",
+"label": "JD"
+},
+{
+"id": 37,
+"color": "0x1E9EFFFF",
+"label": "QD"
+},
+{
+"id": 38,
+"color": "0x1E9EFFFF",
+"label": "KD"
+},
+{
+"id": 39,
+"color": "0x1E9EFFFF",
+"label": "AC"
+},
+{
+"id": 40,
+"color": "0x1E9EFFFF",
+"label": "2C"
+},
+{
+"id": 41,
+"color": "0x1E9EFFFF",
+"label": "3C"
+},
+{
+"id": 42,
+"color": "0x1E9EFFFF",
+"label": "4C"
+},
+{
+"id": 43,
+"color": "0x1E9EFFFF",
+"label": "5C"
+},
+{
+"id": 44,
+"color": "0x1E9EFFFF",
+"label": "6C"
+},
+{
+"id": 45,
+"color": "0x1E9EFFFF",
+"label": "7C"
+},
+{
+"id": 46,
+"color": "0x1E9EFFFF",
+"label": "8C"
+},
+{
+"id": 47,
+"color": "0x1E9EFFFF",
+"label": "9C"
+},
+{
+"id": 48,
+"color": "0x1E9EFFFF",
+"label": "10C"
+},
+{
+"id": 49,
+"color": "0x1E9EFFFF",
+"label": "JC"
+},
+{
+"id": 50,
+"color": "0x1E9EFFFF",
+"label": "QC"
+},
+{
+"id": 51,
+"color": "0x1E9EFFFF",
+"label": "KC"
+},
+{
+"id": 52,
+"color": "0x1E9EFFFF",
+"label": "back"
+},
+{
+"id": 53,
+"color": "0x1E9EFFFF",
+"label": "chip_red"
+},
+{
+"id": 54,
+"color": "0x1E9EFFFF",
+"label": "chip_green"
+},
+{
+"id": 55,
+"color": "0x1E9EFFFF",
+"label": "chip_black"
+}
+]

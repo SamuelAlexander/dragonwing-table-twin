@@ -1,0 +1,12 @@
+# parts of the diagrams; the finished pictures carry the mark
+images/src/assets/*
+# the red headline band is this project's alert, approved in the hero; the red blocks in the picture are real chips
+images/hero.gif  rule:state-fill  # the alert headline
+images/bet-left.gif  rule:state-fill  # the alert headline
+images/card-swapped.gif  rule:state-fill  # the alert headline
+images/chip-added.gif  rule:state-fill  # the alert headline, and the edge of a red chip
+images/chip-taken.gif  rule:state-fill  # the alert headline
+images/paid-too-little.gif  rule:state-fill  # the alert headline
+images/paid-too-much.gif  rule:state-fill  # the alert headline
+images/cameras.gif  rule:extra-chips  # red poker chips, not alert chips
+images/training.gif  rule:extra-chips  # red poker chips and cards in the training pictures

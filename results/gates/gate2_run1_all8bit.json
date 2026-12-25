@@ -1,0 +1,26 @@
+{
+ "video": "gate2.mp4",
+ "board": "gate2_board.jsonl",
+ "checkpoint": "runs_old/s/last.pth",
+ "frames": 150,
+ "board_frames": 150,
+ "float_boxes": 3651,
+ "matched_same_class": 0.9633,
+ "matched_any_class": 0.9649,
+ "most_board_boxes_in_a_frame": 49,
+ "mean_score_change": -0.0085,
+ "missed_classes": {
+  "chip_black": 20,
+  "chip_red": 17,
+  "chip_green": 12,
+  "back": 7,
+  "3D": 5,
+  "KD": 5,
+  "JC": 5,
+  "KH": 5,
+  "3C": 4,
+  "JS": 3,
+  "2S": 3,
+  "AD": 3
+ }
+}

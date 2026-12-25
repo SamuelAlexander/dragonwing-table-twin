@@ -1,0 +1,44 @@
+{
+ "checkpoint": "runs/s/last.pth",
+ "data": "data/full_2.13",
+ "ann": "knoll_000.json",
+ "width": 1920,
+ "conf": 0.4,
+ "images": 116,
+ "unlabeled_boxes": 30,
+ "median_index_short_side_px": 25.8,
+ "confusions": {
+  "5C>9C": 7,
+  "9C>QC": 5,
+  "6C>QC": 5,
+  "6D>9D": 3,
+  "5D>9D": 3,
+  "QS>QC": 2,
+  "5S>9S": 2,
+  "8D>4D": 1,
+  "5D>8D": 1,
+  "6S>8S": 1,
+  "chip_black>chip_green": 1,
+  "9S>QS": 1,
+  "4C>KC": 1,
+  "7D>JD": 1
+ },
+ "index": {
+  "n": 2017,
+  "right": 0.9688,
+  "wrong": 0.0164,
+  "missed": 0.0149
+ },
+ "back": {
+  "n": 139,
+  "right": 0.9928,
+  "wrong": 0.0,
+  "missed": 0.0072
+ },
+ "chip": {
+  "n": 732,
+  "right": 0.9973,
+  "wrong": 0.0014,
+  "missed": 0.0014
+ }
+}

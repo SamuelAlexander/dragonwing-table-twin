@@ -1,0 +1,51 @@
+{
+ "late-chip": {
+  "fps": [
+   24.3,
+   24.3,
+   23.9
+  ],
+  "mean_fps": 24.2,
+  "ms": {
+   "wait for the source": 5.3,
+   "engine: look": 19.2,
+   "engine: ledger": 0.9,
+   "engine: jpeg": 15.7,
+   "in it: read_stacks": 5.0,
+   "in it: hands": 12.9,
+   "in it: publish": 0.1
+  }
+ },
+ "swapped-card": {
+  "fps": [
+   25.4,
+   25.1,
+   25.4
+  ],
+  "mean_fps": 25.3,
+  "ms": {
+   "wait for the source": 5.0,
+   "engine: look": 19.3,
+   "engine: ledger": 0.8,
+   "engine: jpeg": 14.1,
+   "in it: read_stacks": 4.5,
+   "in it: hands": 14.1,
+   "in it: publish": 0.1
+  }
+ },
+ "all": {
+  "mean_fps": 24.7,
+  "min": 23.9,
+  "max": 25.4,
+  "runs": 6
+ },
+ "detector_pipeline_fps": {
+  "runs": [
+   56.2,
+   55.76,
+   55.97
+  ],
+  "mean": 56.0
+ },
+ "what": "from results/board/speed_trained.log"
+}

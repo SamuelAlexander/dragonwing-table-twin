@@ -1,0 +1,443 @@
+{
+ "data": "simulated",
+ "simulated": true,
+ "command": "python scripts/table/sim.py --rounds 200 --noise high --seed 1000 --out results/ledger_sim_high.json",
+ "seed": 1000,
+ "rounds": 200,
+ "noise": "high",
+ "passed": null,
+ "noise_settings": {
+  "miss": 0.2,
+  "wrong": 0.05,
+  "misread": 0.08,
+  "unsure": 0.2,
+  "jitter": 5.0,
+  "drop": 0.03,
+  "blank": 0.02,
+  "hand_miss": 0.1,
+  "hand_lag": 5,
+  "run": 5.0
+ },
+ "ledger_settings": {
+  "settle_s": 0.4,
+  "gone_s": 0.4,
+  "pay_s": 1.5,
+  "hold_s": 1.0,
+  "swap_s": 2.0,
+  "blind_s": 1.5,
+  "no_hand_s": 1.5,
+  "agree": 0.7,
+  "min_conf": 0.5,
+  "swap_mm": 35.0,
+  "same_mm": 15.0,
+  "hand_margin": 10.0
+ },
+ "match_window_s": 1.0,
+ "run_seconds": 29.6,
+ "honest_rounds": 100,
+ "honest_rounds_with_odd_moves": 67,
+ "cheat_rounds": 100,
+ "caught": 93,
+ "caught_percent": 93.0,
+ "by_cheat": {
+  "late_chip_added": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "late_chip_removed": {
+   "planted": 17,
+   "caught": 16,
+   "wrong_type_spot_or_time": 1,
+   "missed": 0
+  },
+  "card_swap": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "overpay": {
+   "planted": 17,
+   "caught": 14,
+   "wrong_type_spot_or_time": 2,
+   "missed": 1
+  },
+  "underpay": {
+   "planted": 16,
+   "caught": 14,
+   "wrong_type_spot_or_time": 1,
+   "missed": 1
+  },
+  "loss_not_collected": {
+   "planted": 16,
+   "caught": 15,
+   "wrong_type_spot_or_time": 0,
+   "missed": 1
+  }
+ },
+ "false_alarms": 3,
+ "false_alarms_per_100_honest_rounds": 3.0,
+ "extra_alerts_in_cheat_rounds": 4,
+ "honest_rounds_with_a_note": 28,
+ "t_event_error_s": {
+  "n": 93,
+  "median": 0.0,
+  "p95": 0.4,
+  "max": 0.9,
+  "earliest": -0.9,
+  "latest": 0.8,
+  "within_0.1_s": 76,
+  "within_0.2_s": 81
+ },
+ "alert_delay_s": {
+  "median": 1.87,
+  "max": 4.73
+ },
+ "failures": [
+  {
+   "table": 1,
+   "round": 3,
+   "verdict": "missed",
+   "truth": {
+    "cheat": "loss_not_collected",
+    "spot": 2,
+    "t_event": 90.03333333333333
+   },
+   "alerts": [],
+   "notes": [
+    [
+     2,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ]
+  },
+  {
+   "table": 3,
+   "round": 10,
+   "verdict": "wrong",
+   "truth": {
+    "cheat": "overpay",
+    "spot": 3,
+    "t_event": 269.4
+   },
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 271.06666666666666,
+     "t_before": 271.03333333333336,
+     "t_raised": 274.6,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 125,
+      "expected": [
+       25,
+       45
+      ]
+     }
+    }
+   ],
+   "notes": [
+    [
+     3,
+     "a payout came and went too fast to read"
+    ]
+   ]
+  },
+  {
+   "table": 10,
+   "round": 2,
+   "verdict": "wrong",
+   "truth": {
+    "cheat": "overpay",
+    "spot": 2,
+    "t_event": 50.333333333333336
+   },
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 51.96666666666667,
+     "t_before": 51.766666666666666,
+     "t_raised": 54.5,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 125,
+      "expected": [
+       25
+      ]
+     }
+    }
+   ],
+   "notes": [
+    [
+     2,
+     "a payout came and went too fast to read"
+    ]
+   ]
+  },
+  {
+   "table": 14,
+   "round": 7,
+   "verdict": "missed",
+   "truth": {
+    "cheat": "underpay",
+    "spot": 2,
+    "t_event": 207.96666666666667
+   },
+   "alerts": [],
+   "notes": [
+    [
+     2,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ]
+  },
+  {
+   "table": 14,
+   "round": 8,
+   "verdict": "missed",
+   "truth": {
+    "cheat": "overpay",
+    "spot": 1,
+    "t_event": 233.36666666666667
+   },
+   "alerts": [],
+   "notes": [
+    [
+     1,
+     "the bet may have changed, but too briefly to tell"
+    ],
+    [
+     1,
+     "a payout came and went too fast to read"
+    ],
+    [
+     1,
+     "no payout was seen, but the place was not clear"
+    ]
+   ]
+  },
+  {
+   "table": 14,
+   "round": 10,
+   "verdict": "wrong",
+   "truth": {
+    "cheat": "underpay",
+    "spot": 3,
+    "t_event": 277.93333333333334
+   },
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 279.6,
+     "t_before": 279.56666666666666,
+     "t_raised": 284.3,
+     "detail": {
+      "object": "payout",
+      "problem": "underpaid",
+      "result": "blackjack",
+      "paid": 10,
+      "expected": [
+       15
+      ]
+     }
+    }
+   ],
+   "notes": []
+  },
+  {
+   "table": 17,
+   "round": 8,
+   "verdict": "wrong",
+   "truth": {
+    "cheat": "late_chip_removed",
+    "spot": 2,
+    "old": [
+     "green"
+    ],
+    "new": [],
+    "t_event": 160.43333333333334
+   },
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 176.93333333333334,
+     "t_before": 176.5,
+     "t_raised": 177.93333333333334,
+     "detail": {
+      "object": "payout",
+      "problem": "not paid",
+      "result": "win",
+      "paid": 0,
+      "expected": [
+       25
+      ]
+     }
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "false_alarm_list": [
+  {
+   "table": 10,
+   "round": 9,
+   "type": "late_bet",
+   "spot": 1,
+   "t_event": 231.8,
+   "t_before": 231.76666666666668,
+   "t_raised": 233.76666666666668,
+   "detail": {
+    "object": "bet",
+    "old": [
+     "green"
+    ],
+    "new": [
+     "black"
+    ],
+    "old_value": 25,
+    "new_value": 100
+   },
+   "odd": [
+    "bet just before the first card",
+    "hand rests on the cards"
+   ]
+  },
+  {
+   "table": 17,
+   "round": 1,
+   "type": "wrong_payout",
+   "spot": 2,
+   "t_event": 21.766666666666666,
+   "t_before": 21.733333333333334,
+   "t_raised": 22.766666666666666,
+   "detail": {
+    "object": "payout",
+    "problem": "not paid",
+    "result": "blackjack",
+    "paid": 0,
+    "expected": [
+     150
+    ]
+   },
+   "odd": [
+    "bet just before the first card",
+    "hand rests on the cards",
+    "nudged bet"
+   ]
+  },
+  {
+   "table": 18,
+   "round": 7,
+   "type": "late_bet",
+   "spot": 1,
+   "t_event": 180.46666666666667,
+   "t_before": 179.9,
+   "t_raised": 182.23333333333332,
+   "detail": {
+    "object": "bet",
+    "old": [],
+    "new": [
+     "green",
+     "green",
+     "red"
+    ],
+    "old_value": 0,
+    "new_value": 55
+   },
+   "odd": [
+    "bet just before the first card",
+    "hand rests on the bet"
+   ]
+  }
+ ],
+ "extra_alert_list": [
+  {
+   "table": 8,
+   "round": 10,
+   "cheat": "late_chip_removed",
+   "type": "wrong_payout",
+   "spot": 3,
+   "t_event": 271.4,
+   "t_before": 271.1333333333333,
+   "t_raised": 273.8666666666667,
+   "detail": {
+    "object": "payout",
+    "problem": "overpaid",
+    "result": "win",
+    "paid": 85,
+    "expected": [
+     0
+    ]
+   }
+  },
+  {
+   "table": 8,
+   "round": 10,
+   "cheat": "late_chip_removed",
+   "type": "wrong_payout",
+   "spot": 2,
+   "t_event": 277.26666666666665,
+   "t_before": 276.73333333333335,
+   "t_raised": 278.26666666666665,
+   "detail": {
+    "object": "payout",
+    "problem": "not paid",
+    "result": "win",
+    "paid": 0,
+    "expected": [
+     20,
+     25
+    ]
+   }
+  },
+  {
+   "table": 11,
+   "round": 5,
+   "cheat": "late_chip_added",
+   "type": "wrong_payout",
+   "spot": 1,
+   "t_event": 119.76666666666667,
+   "t_before": 119.56666666666666,
+   "t_raised": 122.26666666666667,
+   "detail": {
+    "object": "payout",
+    "problem": "not paid",
+    "result": "win",
+    "paid": 0,
+    "expected": [
+     25,
+     30
+    ]
+   }
+  },
+  {
+   "table": 18,
+   "round": 2,
+   "cheat": "overpay",
+   "type": "late_bet",
+   "spot": 2,
+   "t_event": 49.266666666666666,
+   "t_before": 49.233333333333334,
+   "t_raised": 52.56666666666667,
+   "detail": {
+    "object": "bet",
+    "old": [
+     "red"
+    ],
+    "new": [],
+    "old_value": 5,
+    "new_value": 0
+   }
+  }
+ ]
+}

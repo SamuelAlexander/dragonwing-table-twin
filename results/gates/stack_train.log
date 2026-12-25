@@ -1,0 +1,7 @@
+675060 parameters, 60000 crops, cuda
+5 0.1145 {'n': 4000, 'right_no_abstain': 0.976, 'count_right_no_abstain': 0.9925, 'right': 0.976, 'wrong': 0.024, 'not_sure': 0.0} 3.2 min
+10 0.1056 {'n': 4000, 'right_no_abstain': 0.9852, 'count_right_no_abstain': 0.9973, 'right': 0.9852, 'wrong': 0.0147, 'not_sure': 0.0} 6.6 min
+15 0.1017 {'n': 4000, 'right_no_abstain': 0.9927, 'count_right_no_abstain': 0.9967, 'right': 0.9928, 'wrong': 0.0073, 'not_sure': 0.0} 10.0 min
+20 0.0971 {'n': 4000, 'right_no_abstain': 0.9952, 'count_right_no_abstain': 0.998, 'right': 0.9952, 'wrong': 0.0047, 'not_sure': 0.0} 13.4 min
+25 0.0963 {'n': 4000, 'right_no_abstain': 0.9952, 'count_right_no_abstain': 0.9977, 'right': 0.9952, 'wrong': 0.0047, 'not_sure': 0.0} 16.8 min
+level 0.3 validation {'n': 4000, 'right_no_abstain': 0.9952, 'count_right_no_abstain': 0.9977, 'right': 0.9952, 'wrong': 0.0047, 'not_sure': 0.0}

@@ -1,0 +1,527 @@
+{
+ "checkpoint": "runs/stack/last.pth",
+ "level": 0.3,
+ "note": "generated crops, chip styles kept out of training",
+ "st_test_elev10": {
+  "all": {
+   "n": 2000,
+   "right_no_abstain": 0.999,
+   "count_right_no_abstain": 1.0,
+   "right": 0.999,
+   "wrong": 0.001,
+   "not_sure": 0.0
+  },
+  "chips_0": {
+   "n": 354,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_1": {
+   "n": 313,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_2": {
+   "n": 323,
+   "right_no_abstain": 0.9969,
+   "count_right_no_abstain": 1.0,
+   "right": 0.9969,
+   "wrong": 0.0031,
+   "not_sure": 0.0
+  },
+  "chips_3": {
+   "n": 334,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_4": {
+   "n": 321,
+   "right_no_abstain": 0.9969,
+   "count_right_no_abstain": 1.0,
+   "right": 0.9969,
+   "wrong": 0.0031,
+   "not_sure": 0.0
+  },
+  "chips_5": {
+   "n": 355,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  }
+ },
+ "st_test_elev15": {
+  "all": {
+   "n": 2000,
+   "right_no_abstain": 0.999,
+   "count_right_no_abstain": 1.0,
+   "right": 0.999,
+   "wrong": 0.001,
+   "not_sure": 0.0
+  },
+  "chips_0": {
+   "n": 354,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_1": {
+   "n": 313,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_2": {
+   "n": 323,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_3": {
+   "n": 334,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_4": {
+   "n": 321,
+   "right_no_abstain": 0.9969,
+   "count_right_no_abstain": 1.0,
+   "right": 0.9969,
+   "wrong": 0.0031,
+   "not_sure": 0.0
+  },
+  "chips_5": {
+   "n": 355,
+   "right_no_abstain": 0.9972,
+   "count_right_no_abstain": 1.0,
+   "right": 0.9972,
+   "wrong": 0.0028,
+   "not_sure": 0.0
+  }
+ },
+ "st_test_elev20": {
+  "all": {
+   "n": 2000,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_0": {
+   "n": 354,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_1": {
+   "n": 313,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_2": {
+   "n": 323,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_3": {
+   "n": 334,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_4": {
+   "n": 321,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_5": {
+   "n": 355,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  }
+ },
+ "st_test_elev30": {
+  "all": {
+   "n": 2000,
+   "right_no_abstain": 0.9985,
+   "count_right_no_abstain": 1.0,
+   "right": 0.9985,
+   "wrong": 0.0015,
+   "not_sure": 0.0
+  },
+  "chips_0": {
+   "n": 354,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_1": {
+   "n": 313,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_2": {
+   "n": 323,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_3": {
+   "n": 334,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_4": {
+   "n": 321,
+   "right_no_abstain": 0.9938,
+   "count_right_no_abstain": 1.0,
+   "right": 0.9938,
+   "wrong": 0.0062,
+   "not_sure": 0.0
+  },
+  "chips_5": {
+   "n": 355,
+   "right_no_abstain": 0.9972,
+   "count_right_no_abstain": 1.0,
+   "right": 0.9972,
+   "wrong": 0.0028,
+   "not_sure": 0.0
+  }
+ },
+ "st_test_elev40": {
+  "all": {
+   "n": 2000,
+   "right_no_abstain": 0.979,
+   "count_right_no_abstain": 0.995,
+   "right": 0.979,
+   "wrong": 0.021,
+   "not_sure": 0.0
+  },
+  "chips_0": {
+   "n": 354,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_1": {
+   "n": 313,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_2": {
+   "n": 323,
+   "right_no_abstain": 0.9907,
+   "count_right_no_abstain": 0.9938,
+   "right": 0.9907,
+   "wrong": 0.0093,
+   "not_sure": 0.0
+  },
+  "chips_3": {
+   "n": 334,
+   "right_no_abstain": 0.988,
+   "count_right_no_abstain": 0.991,
+   "right": 0.988,
+   "wrong": 0.012,
+   "not_sure": 0.0
+  },
+  "chips_4": {
+   "n": 321,
+   "right_no_abstain": 0.9751,
+   "count_right_no_abstain": 0.9938,
+   "right": 0.9751,
+   "wrong": 0.0249,
+   "not_sure": 0.0
+  },
+  "chips_5": {
+   "n": 355,
+   "right_no_abstain": 0.9239,
+   "count_right_no_abstain": 0.9915,
+   "right": 0.9239,
+   "wrong": 0.0761,
+   "not_sure": 0.0
+  }
+ },
+ "st_test_elev5": {
+  "all": {
+   "n": 2000,
+   "right_no_abstain": 0.994,
+   "count_right_no_abstain": 0.996,
+   "right": 0.994,
+   "wrong": 0.004,
+   "not_sure": 0.002
+  },
+  "chips_0": {
+   "n": 354,
+   "right_no_abstain": 0.9915,
+   "count_right_no_abstain": 0.9915,
+   "right": 0.9915,
+   "wrong": 0.0085,
+   "not_sure": 0.0
+  },
+  "chips_1": {
+   "n": 313,
+   "right_no_abstain": 0.9872,
+   "count_right_no_abstain": 0.9936,
+   "right": 0.9872,
+   "wrong": 0.0064,
+   "not_sure": 0.0064
+  },
+  "chips_2": {
+   "n": 323,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_3": {
+   "n": 334,
+   "right_no_abstain": 0.997,
+   "count_right_no_abstain": 0.997,
+   "right": 0.997,
+   "wrong": 0.0,
+   "not_sure": 0.003
+  },
+  "chips_4": {
+   "n": 321,
+   "right_no_abstain": 0.9969,
+   "count_right_no_abstain": 1.0,
+   "right": 0.9969,
+   "wrong": 0.0031,
+   "not_sure": 0.0
+  },
+  "chips_5": {
+   "n": 355,
+   "right_no_abstain": 0.9915,
+   "count_right_no_abstain": 0.9944,
+   "right": 0.9915,
+   "wrong": 0.0056,
+   "not_sure": 0.0028
+  }
+ },
+ "st_test_elev60": {
+  "all": {
+   "n": 2000,
+   "right_no_abstain": 0.4835,
+   "count_right_no_abstain": 0.5215,
+   "right": 0.4835,
+   "wrong": 0.5165,
+   "not_sure": 0.0
+  },
+  "chips_0": {
+   "n": 354,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_1": {
+   "n": 313,
+   "right_no_abstain": 0.9361,
+   "count_right_no_abstain": 0.9361,
+   "right": 0.9361,
+   "wrong": 0.0639,
+   "not_sure": 0.0
+  },
+  "chips_2": {
+   "n": 323,
+   "right_no_abstain": 0.7245,
+   "count_right_no_abstain": 0.7957,
+   "right": 0.7245,
+   "wrong": 0.2755,
+   "not_sure": 0.0
+  },
+  "chips_3": {
+   "n": 334,
+   "right_no_abstain": 0.2425,
+   "count_right_no_abstain": 0.3713,
+   "right": 0.2425,
+   "wrong": 0.7575,
+   "not_sure": 0.0
+  },
+  "chips_4": {
+   "n": 321,
+   "right_no_abstain": 0.0125,
+   "count_right_no_abstain": 0.0405,
+   "right": 0.0125,
+   "wrong": 0.9875,
+   "not_sure": 0.0
+  },
+  "chips_5": {
+   "n": 355,
+   "right_no_abstain": 0.0028,
+   "count_right_no_abstain": 0.0056,
+   "right": 0.0028,
+   "wrong": 0.9972,
+   "not_sure": 0.0
+  }
+ },
+ "st_test_ppm1.4": {
+  "all": {
+   "n": 2000,
+   "right_no_abstain": 0.9915,
+   "count_right_no_abstain": 0.9965,
+   "right": 0.9915,
+   "wrong": 0.008,
+   "not_sure": 0.0005
+  },
+  "chips_0": {
+   "n": 354,
+   "right_no_abstain": 0.9972,
+   "count_right_no_abstain": 0.9972,
+   "right": 0.9972,
+   "wrong": 0.0028,
+   "not_sure": 0.0
+  },
+  "chips_1": {
+   "n": 313,
+   "right_no_abstain": 0.9936,
+   "count_right_no_abstain": 0.9968,
+   "right": 0.9936,
+   "wrong": 0.0064,
+   "not_sure": 0.0
+  },
+  "chips_2": {
+   "n": 323,
+   "right_no_abstain": 0.9969,
+   "count_right_no_abstain": 0.9969,
+   "right": 0.9969,
+   "wrong": 0.0031,
+   "not_sure": 0.0
+  },
+  "chips_3": {
+   "n": 334,
+   "right_no_abstain": 0.988,
+   "count_right_no_abstain": 0.997,
+   "right": 0.988,
+   "wrong": 0.012,
+   "not_sure": 0.0
+  },
+  "chips_4": {
+   "n": 321,
+   "right_no_abstain": 0.9907,
+   "count_right_no_abstain": 1.0,
+   "right": 0.9907,
+   "wrong": 0.0093,
+   "not_sure": 0.0
+  },
+  "chips_5": {
+   "n": 355,
+   "right_no_abstain": 0.9831,
+   "count_right_no_abstain": 0.9915,
+   "right": 0.9831,
+   "wrong": 0.0141,
+   "not_sure": 0.0028
+  }
+ },
+ "st_test_ppm3.0": {
+  "all": {
+   "n": 2000,
+   "right_no_abstain": 0.999,
+   "count_right_no_abstain": 0.9995,
+   "right": 0.999,
+   "wrong": 0.0005,
+   "not_sure": 0.0005
+  },
+  "chips_0": {
+   "n": 354,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_1": {
+   "n": 313,
+   "right_no_abstain": 0.9936,
+   "count_right_no_abstain": 0.9968,
+   "right": 0.9936,
+   "wrong": 0.0032,
+   "not_sure": 0.0032
+  },
+  "chips_2": {
+   "n": 323,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_3": {
+   "n": 334,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_4": {
+   "n": 321,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  },
+  "chips_5": {
+   "n": 355,
+   "right_no_abstain": 1.0,
+   "count_right_no_abstain": 1.0,
+   "right": 1.0,
+   "wrong": 0.0,
+   "not_sure": 0.0
+  }
+ }
+}

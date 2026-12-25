@@ -1,0 +1,45 @@
+{
+ "checkpoint": "runs/s2/last.pth",
+ "data": "data/final_published_2.13",
+ "ann": "test.json",
+ "width": 1920,
+ "conf": 0.4,
+ "images": 200,
+ "unlabeled_boxes": 74,
+ "median_index_short_side_px": 20.3,
+ "confusions": {
+  "4D>4S": 42,
+  "5D>5S": 36,
+  "8D>8S": 32,
+  "3D>3S": 32,
+  "7D>7S": 26,
+  "6D>6S": 24,
+  "JD>JS": 23,
+  "QD>QS": 22,
+  "2D>2S": 22,
+  "9D>9S": 19,
+  "KD>KS": 14,
+  "AD>AS": 12,
+  "10D>10S": 10,
+  "4C>4S": 6,
+  "8C>8S": 5
+ },
+ "index": {
+  "n": 3493,
+  "right": 0.7166,
+  "wrong": 0.1071,
+  "missed": 0.1764
+ },
+ "back": {
+  "n": 278,
+  "right": 0.9928,
+  "wrong": 0.0,
+  "missed": 0.0072
+ },
+ "chip": {
+  "n": 1262,
+  "right": 0.996,
+  "wrong": 0.0024,
+  "missed": 0.0016
+ }
+}

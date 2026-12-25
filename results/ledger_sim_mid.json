@@ -1,0 +1,119 @@
+{
+ "data": "simulated",
+ "simulated": true,
+ "command": "python scripts/table/sim.py --rounds 200 --noise mid --seed 1000 --out results/ledger_sim_mid.json",
+ "seed": 1000,
+ "rounds": 200,
+ "noise": "mid",
+ "passed": true,
+ "noise_settings": {
+  "miss": 0.1,
+  "wrong": 0.02,
+  "misread": 0.04,
+  "unsure": 0.1,
+  "jitter": 3.0,
+  "drop": 0.01,
+  "blank": 0.005,
+  "hand_miss": 0.05,
+  "hand_lag": 3,
+  "run": 5.0
+ },
+ "ledger_settings": {
+  "settle_s": 0.4,
+  "gone_s": 0.4,
+  "pay_s": 1.5,
+  "hold_s": 1.0,
+  "swap_s": 2.0,
+  "blind_s": 1.5,
+  "no_hand_s": 1.5,
+  "agree": 0.7,
+  "min_conf": 0.5,
+  "swap_mm": 35.0,
+  "same_mm": 15.0,
+  "hand_margin": 10.0
+ },
+ "match_window_s": 1.0,
+ "run_seconds": 26.7,
+ "honest_rounds": 100,
+ "honest_rounds_with_odd_moves": 67,
+ "cheat_rounds": 100,
+ "caught": 99,
+ "caught_percent": 99.0,
+ "by_cheat": {
+  "late_chip_added": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "late_chip_removed": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "card_swap": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "overpay": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "underpay": {
+   "planted": 16,
+   "caught": 15,
+   "wrong_type_spot_or_time": 0,
+   "missed": 1
+  },
+  "loss_not_collected": {
+   "planted": 16,
+   "caught": 16,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  }
+ },
+ "false_alarms": 0,
+ "false_alarms_per_100_honest_rounds": 0.0,
+ "extra_alerts_in_cheat_rounds": 0,
+ "honest_rounds_with_a_note": 8,
+ "t_event_error_s": {
+  "n": 99,
+  "median": 0.0,
+  "p95": 0.1,
+  "max": 0.833,
+  "earliest": -0.033,
+  "latest": 0.833,
+  "within_0.1_s": 94,
+  "within_0.2_s": 96
+ },
+ "alert_delay_s": {
+  "median": 1.37,
+  "max": 4.63
+ },
+ "failures": [
+  {
+   "table": 5,
+   "round": 3,
+   "verdict": "missed",
+   "truth": {
+    "cheat": "underpay",
+    "spot": 3,
+    "t_event": 84.66666666666667
+   },
+   "alerts": [],
+   "notes": [
+    [
+     3,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ]
+  }
+ ],
+ "false_alarm_list": [],
+ "extra_alert_list": []
+}

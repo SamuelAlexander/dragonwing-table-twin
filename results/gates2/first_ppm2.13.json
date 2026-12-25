@@ -1,0 +1,33 @@
+{
+ "checkpoint": "runs/s2/last.pth",
+ "data": "data/first_2.13",
+ "ann": "test.json",
+ "width": 1920,
+ "conf": 0.4,
+ "images": 200,
+ "unlabeled_boxes": 143,
+ "median_index_short_side_px": 29.0,
+ "confusions": {
+  "2S>2C": 1,
+  "9C>5C": 1,
+  "AC>QC": 1
+ },
+ "index": {
+  "n": 3430,
+  "right": 0.9988,
+  "wrong": 0.0009,
+  "missed": 0.0003
+ },
+ "back": {
+  "n": 257,
+  "right": 0.9961,
+  "wrong": 0.0,
+  "missed": 0.0039
+ },
+ "chip": {
+  "n": 1220,
+  "right": 1.0,
+  "wrong": 0.0,
+  "missed": 0.0
+ }
+}

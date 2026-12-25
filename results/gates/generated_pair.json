@@ -1,0 +1,135 @@
+{
+ "label": "AI-generated",
+ "models": "runs",
+ "clip_a": {
+  "corner_reads": 368,
+  "right": 368,
+  "wrong": 0,
+  "missed": 0,
+  "right_share": 1.0,
+  "by_corner": {
+   "KH a": {
+    "right": 54,
+    "of": 54,
+    "vote": "KH"
+   },
+   "8C a": {
+    "right": 54,
+    "of": 54,
+    "vote": "8C"
+   },
+   "8C b": {
+    "right": 54,
+    "of": 54,
+    "vote": "8C"
+   },
+   "10S a": {
+    "right": 54,
+    "of": 54,
+    "vote": "10S"
+   },
+   "7D a": {
+    "right": 54,
+    "of": 54,
+    "vote": "7D"
+   },
+   "7D b": {
+    "right": 10,
+    "of": 10,
+    "vote": "7D"
+   },
+   "4C a": {
+    "right": 44,
+    "of": 44,
+    "vote": "4C"
+   },
+   "4C b": {
+    "right": 44,
+    "of": 44,
+    "vote": "4C"
+   }
+  },
+  "cards_right_by_vote": 5,
+  "cards": 5
+ },
+ "control_plain_layout": {
+  "corner_reads": 361,
+  "right": 361,
+  "wrong": 0,
+  "missed": 0,
+  "right_share": 1.0,
+  "by_corner": {
+   "KH a": {
+    "right": 53,
+    "of": 53,
+    "vote": "KH"
+   },
+   "8C a": {
+    "right": 53,
+    "of": 53,
+    "vote": "8C"
+   },
+   "8C b": {
+    "right": 53,
+    "of": 53,
+    "vote": "8C"
+   },
+   "10S a": {
+    "right": 53,
+    "of": 53,
+    "vote": "10S"
+   },
+   "7D a": {
+    "right": 53,
+    "of": 53,
+    "vote": "7D"
+   },
+   "7D b": {
+    "right": 10,
+    "of": 10,
+    "vote": "7D"
+   },
+   "4C a": {
+    "right": 43,
+    "of": 43,
+    "vote": "4C"
+   },
+   "4C b": {
+    "right": 43,
+    "of": 43,
+    "vote": "4C"
+   }
+  },
+  "cards_right_by_vote": 5,
+  "cards": 5
+ },
+ "whole_chain": {
+  "alerts": [
+   [
+    "late_bet",
+    2,
+    3.667
+   ]
+  ],
+  "late_chip_error_s": 0.167,
+  "wrong_cards_settled": [],
+  "final_hands": {
+   "1": [
+    "8C",
+    "KH"
+   ],
+   "2": [
+    "10S",
+    "4C",
+    "7D"
+   ]
+  }
+ },
+ "marks": {
+  "at least 95 % of 368 corners right": true,
+  "all five cards right by vote": true,
+  "no wrong card settled": true,
+  "late chip dated within 0.2 s": true,
+  "one alert and no other": true
+ }
+}

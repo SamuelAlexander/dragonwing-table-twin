@@ -1,0 +1,19 @@
+Speed on the IQ-9075, 25 Dec 2026. Trained w8a8 detector (models/table_s_w8a8.tflite), both sample clips, every core's governor on
+performance, htp_performance_mode 1, container qimsdk-python. Overhead 1920 x 1080, side 1280 x 720. First frame (graph load) left out.
+
+== The whole app: check_source.py speed, clips in turn, 3 rounds ==
+# idle SoC 48100 mC, load 0.28, 2026-12-25T06:34:55+00:00
+{"check": "speed", "grade": "pinned", "clip": "late-chip", "frames": 145, "fps": 24.3, "ms_per_frame": {"wait for the source": 5.28, "engine: look": 19.1, "engine: ledger": 0.86, "engine: jpeg": 15.62, "in it: read_stacks": 5.06, "in it: hands": 12.75, "in it: publish": 0.13}, "perf": "1", "most_boxes": 150, "governor": ["performance"], "lost": {}, "raised": ["late_bet"]}
+{"check": "speed", "grade": "pinned", "clip": "swapped-card", "frames": 480, "fps": 25.4, "ms_per_frame": {"wait for the source": 4.89, "engine: look": 19.29, "engine: ledger": 0.83, "engine: jpeg": 14.14, "in it: read_stacks": 4.53, "in it: hands": 14.11, "in it: publish": 0.11}, "perf": "1", "most_boxes": 150, "governor": ["performance"], "lost": {}, "raised": ["card_swap"]}
+{"check": "speed", "grade": "pinned", "clip": "late-chip", "frames": 145, "fps": 24.3, "ms_per_frame": {"wait for the source": 5.24, "engine: look": 19.12, "engine: ledger": 0.87, "engine: jpeg": 15.6, "in it: read_stacks": 5.12, "in it: hands": 12.74, "in it: publish": 0.13}, "perf": "1", "most_boxes": 150, "governor": ["performance"], "lost": {}, "raised": ["late_bet"]}
+{"check": "speed", "grade": "pinned", "clip": "swapped-card", "frames": 480, "fps": 25.1, "ms_per_frame": {"wait for the source": 5.29, "engine: look": 19.29, "engine: ledger": 0.84, "engine: jpeg": 14.18, "in it: read_stacks": 4.41, "in it: hands": 14.21, "in it: publish": 0.11}, "perf": "1", "most_boxes": 150, "governor": ["performance"], "lost": {}, "raised": ["card_swap"]}
+{"check": "speed", "grade": "pinned", "clip": "late-chip", "frames": 145, "fps": 23.9, "ms_per_frame": {"wait for the source": 5.37, "engine: look": 19.34, "engine: ledger": 0.87, "engine: jpeg": 15.85, "in it: read_stacks": 4.87, "in it: hands": 13.13, "in it: publish": 0.13}, "perf": "1", "most_boxes": 150, "governor": ["performance"], "lost": {}, "raised": ["late_bet"]}
+{"check": "speed", "grade": "pinned", "clip": "swapped-card", "frames": 480, "fps": 25.4, "ms_per_frame": {"wait for the source": 4.95, "engine: look": 19.19, "engine: ledger": 0.84, "engine: jpeg": 14.11, "in it: read_stacks": 4.48, "in it: hands": 14.07, "in it: publish": 0.12}, "perf": "1", "most_boxes": 150, "governor": ["performance"], "lost": {}, "raised": ["card_swap"]}
+# end SoC 53700 mC
+      8 schedutil
+
+== Decoder, converter, detector on the NPU and box reader alone: decode_video.py on samples/swapped-card, 3 runs ==
+{"frames": 480, "fps_after_first": 56.2}
+{"frames": 480, "fps_after_first": 55.76}
+{"frames": 480, "fps_after_first": 55.97}
+Boxes identical to samples/swapped-card/boxes.jsonl.

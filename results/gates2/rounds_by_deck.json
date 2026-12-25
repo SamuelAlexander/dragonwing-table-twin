@@ -1,0 +1,105 @@
+{
+ "what": "All rounds first, they carry the marks; then by deck. Listed before any result.",
+ "data": "rendered",
+ "command": "python scripts/rounds_by_deck.py --dump runs/gates2/dump2",
+ "all_60": {
+  "rounds": 60,
+  "cheats": 30,
+  "caught": 28,
+  "rewind_within_0.2_s": 26,
+  "honest": 30,
+  "honest_with_false_alert": 0,
+  "false_alerts": 0,
+  "not_caught": [
+   "card_swap_6050",
+   "loss_not_collected_6047"
+  ],
+  "rewind_over_0.2_s": {
+   "late_chip_added_6048": -0.6667,
+   "late_chip_removed_6055": -0.6333
+  },
+  "corners": {
+   "n": 96099,
+   "right": 90524,
+   "wrong": 4789,
+   "not_sure": 583,
+   "missed": 203,
+   "extra": 134,
+   "right_percent": 94.2
+  },
+  "stacks": {
+   "n": 25441,
+   "right": 25186,
+   "wrong": 34,
+   "not_sure": 221,
+   "missed": 0,
+   "extra": 1,
+   "right_percent": 99.0
+  }
+ },
+ "red_and_black_decks_48": {
+  "rounds": 48,
+  "cheats": 23,
+  "caught": 23,
+  "rewind_within_0.2_s": 22,
+  "honest": 25,
+  "honest_with_false_alert": 0,
+  "false_alerts": 0,
+  "not_caught": [],
+  "rewind_over_0.2_s": {
+   "late_chip_added_6048": -0.6667
+  },
+  "corners": {
+   "n": 77047,
+   "right": 77047,
+   "wrong": 0,
+   "not_sure": 0,
+   "missed": 0,
+   "extra": 0,
+   "right_percent": 100.0
+  },
+  "stacks": {
+   "n": 20108,
+   "right": 19910,
+   "wrong": 27,
+   "not_sure": 171,
+   "missed": 0,
+   "extra": 1,
+   "right_percent": 99.02
+  }
+ },
+ "other_suit_colors_12": {
+  "rounds": 12,
+  "cheats": 7,
+  "caught": 5,
+  "rewind_within_0.2_s": 4,
+  "honest": 5,
+  "honest_with_false_alert": 0,
+  "false_alerts": 0,
+  "not_caught": [
+   "card_swap_6050",
+   "loss_not_collected_6047"
+  ],
+  "rewind_over_0.2_s": {
+   "late_chip_removed_6055": -0.6333
+  },
+  "corners": {
+   "n": 19052,
+   "right": 13477,
+   "wrong": 4789,
+   "not_sure": 583,
+   "missed": 203,
+   "extra": 134,
+   "right_percent": 70.74
+  },
+  "stacks": {
+   "n": 5333,
+   "right": 5276,
+   "wrong": 7,
+   "not_sure": 50,
+   "missed": 0,
+   "extra": 0,
+   "right_percent": 98.93
+  }
+ }
+}

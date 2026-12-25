@@ -1,0 +1,14 @@
+675060 parameters, 60000 crops, cpu
+5 0.1156 {'n': 4000, 'right_no_abstain': 0.988, 'count_right_no_abstain': 0.9965, 'right': 0.988, 'wrong': 0.012, 'not_sure': 0.0} 43.6 min
+6 0.1086 {'n': 4000, 'right_no_abstain': 0.9895, 'count_right_no_abstain': 0.996, 'right': 0.9895, 'wrong': 0.0105, 'not_sure': 0.0} 52.5 min
+level 0.585 validation {'n': 4000, 'right_no_abstain': 0.9895, 'count_right_no_abstain': 0.996, 'right': 0.985, 'wrong': 0.005, 'not_sure': 0.01}
+st_test_elev10 {'n': 2000, 'right_no_abstain': 0.9985, 'count_right_no_abstain': 0.9995, 'right': 0.995, 'wrong': 0.0005, 'not_sure': 0.0045}
+st_test_elev15 {'n': 2000, 'right_no_abstain': 0.997, 'count_right_no_abstain': 1.0, 'right': 0.9965, 'wrong': 0.001, 'not_sure': 0.0025}
+st_test_elev20 {'n': 2000, 'right_no_abstain': 0.998, 'count_right_no_abstain': 0.9995, 'right': 0.9955, 'wrong': 0.0005, 'not_sure': 0.004}
+st_test_elev30 {'n': 2000, 'right_no_abstain': 0.9945, 'count_right_no_abstain': 0.999, 'right': 0.9945, 'wrong': 0.001, 'not_sure': 0.0045}
+st_test_elev40 {'n': 2000, 'right_no_abstain': 0.956, 'count_right_no_abstain': 0.9875, 'right': 0.9405, 'wrong': 0.0235, 'not_sure': 0.036}
+st_test_elev5 {'n': 2000, 'right_no_abstain': 0.9845, 'count_right_no_abstain': 0.9895, 'right': 0.978, 'wrong': 0.0055, 'not_sure': 0.0165}
+st_test_elev60 {'n': 2000, 'right_no_abstain': 0.4855, 'count_right_no_abstain': 0.5915, 'right': 0.413, 'wrong': 0.276, 'not_sure': 0.311}
+st_test_ppm1.4 {'n': 2000, 'right_no_abstain': 0.9805, 'count_right_no_abstain': 0.9905, 'right': 0.973, 'wrong': 0.0095, 'not_sure': 0.0175}
+st_test_ppm3.0 {'n': 2000, 'right_no_abstain': 0.9975, 'count_right_no_abstain': 0.999, 'right': 0.996, 'wrong': 0.001, 'not_sure': 0.003}
+PREVIEW DONE

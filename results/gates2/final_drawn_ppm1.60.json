@@ -1,0 +1,45 @@
+{
+ "checkpoint": "runs/s2/last.pth",
+ "data": "data/final_drawn_1.60",
+ "ann": "test.json",
+ "width": 1920,
+ "conf": 0.4,
+ "images": 200,
+ "unlabeled_boxes": 170,
+ "median_index_short_side_px": 15.8,
+ "confusions": {
+  "10C>8C": 6,
+  "10H>8H": 5,
+  "10S>8S": 4,
+  "chip_green>chip_black": 3,
+  "10D>QD": 2,
+  "10D>8D": 2,
+  "6H>5H": 2,
+  "6S>5S": 2,
+  "5D>6D": 2,
+  "5H>6H": 2,
+  "8D>6D": 2,
+  "5C>5S": 2,
+  "6C>QC": 1,
+  "2C>2S": 1,
+  "4C>4S": 1
+ },
+ "index": {
+  "n": 5914,
+  "right": 0.9868,
+  "wrong": 0.011,
+  "missed": 0.0022
+ },
+ "back": {
+  "n": 449,
+  "right": 0.9911,
+  "wrong": 0.0,
+  "missed": 0.0089
+ },
+ "chip": {
+  "n": 2125,
+  "right": 0.9958,
+  "wrong": 0.0014,
+  "missed": 0.0028
+ }
+}

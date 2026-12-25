@@ -1,0 +1,17 @@
+# IQ-9075, container qimsdk-python 2.1.0, 24 Dec 2026. UNTRAINED detector table_dry_w8a8.tflite, preview stack reader. Lines kept: results, delegate, errors.
+
+$ scratch script: BoardCameras with the MX Brio overhead (1920 x 1080 MJPG) and videotestsrc as the side camera; no picture saved
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "live, one real webcam + test pattern", "frames": 705, "fps_now": 30.0, "ms": {"look": 11.62, "ledger": 0.34, "jpeg": 14.06}, "ms_from_camera_to_screen_p50_p95": [68, 73], "with_side": 705, "lost": {"boxes without a picture": 1}, "opened": [1, 1], "problems": ["None", "The overhead camera is not open yet", "The overhead camera is not open yet. The side camera is not open yet"], "ended": true}
+ <E> Failed to set powerConfig with error 0x32ce
+
+$ the same, the overhead camera cut off after every 150 pictures
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "live, one real webcam + test pattern", "frames": 470, "fps_now": 18.0, "ms": {"look": 11.48, "ledger": 0.33, "jpeg": 14.21}, "ms_from_camera_to_screen_p50_p95": [66, 73], "with_side": 470, "lost": {"boxes without a picture": 1}, "opened": [4, 1], "problems": ["None", "The overhead camera gives no picture", "The overhead camera is not open yet"], "ended": true}
+ <E> Failed to set powerConfig with error 0x32ce
+ <E> Failed to set powerConfig with error 0x32ce
+ <E> Failed to set powerConfig with error 0x32ce
+ <E> Failed to set powerConfig with error 0x32ce

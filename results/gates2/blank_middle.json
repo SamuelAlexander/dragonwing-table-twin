@@ -1,0 +1,17 @@
+{
+ "what": "diagnosis without a mark: same 24 generated tables, middle of the cards blank or not",
+ "second_detector": {
+  "whole_cards": {
+   "corners": 449,
+   "right": 1.0
+  },
+  "blank_middle": {
+   "corners": 449,
+   "right": 0.9978
+  }
+ },
+ "first_detector": {
+  "whole_cards": 0.996,
+  "blank_middle": 0.699
+ }
+}

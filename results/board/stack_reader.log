@@ -1,0 +1,4 @@
+# IQ-9075, container qimsdk-python 2.1.0, 24 Dec 2026. UNTRAINED detector table_dry_w8a8.tflite, preview stack reader. Lines kept: results, delegate, errors.
+
+$ scratch script: 208 crops of the two rendered rounds, BoardModels on the board against stack_net.py on the Mac
+{"check": "stack reader, OpenCV on the board against PyTorch on the Mac", "opencv": "4.10.0", "crops": 208, "logits_differ_at_most": 9.059906005859375e-06, "level": [0.585, 0.585], "same_answers": 208, "not_sure": 15}

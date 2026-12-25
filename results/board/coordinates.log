@@ -1,0 +1,6 @@
+# IQ-9075, container qimsdk-python 2.1.0, 24 Dec 2026. UNTRAINED detector table_dry_w8a8.tflite, preview stack reader. Lines kept: results, delegate, errors.
+
+$ python3 scripts/board/check_source.py coordinates --clip data/film/late_chip_added_0034 --board data/table_dry_w8a8.tflite
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+ <E> Failed to set powerConfig with error 0x32ce
+{"check": "coordinates", "frames": 60, "boxes": 1726, "input_minus_picture_max": 0, "padding_lines_max": 0, "px_off_if_1080_lines": 0.0001, "px_off_if_1088_lines": [0.12, 7.95], "labels_that_match": 1726}

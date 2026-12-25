@@ -1,0 +1,101 @@
+{
+ "data": "simulated",
+ "simulated": true,
+ "command": "python scripts/table/sim.py --rounds 200 --noise low --seed 1000 --out results/ledger_sim_low.json",
+ "seed": 1000,
+ "rounds": 200,
+ "noise": "low",
+ "passed": true,
+ "noise_settings": {
+  "miss": 0.02,
+  "wrong": 0.005,
+  "misread": 0.01,
+  "unsure": 0.03,
+  "jitter": 1.5,
+  "drop": 0.0,
+  "blank": 0.0,
+  "hand_miss": 0.01,
+  "hand_lag": 1,
+  "run": 5.0
+ },
+ "ledger_settings": {
+  "settle_s": 0.4,
+  "gone_s": 0.4,
+  "pay_s": 1.5,
+  "hold_s": 1.0,
+  "swap_s": 2.0,
+  "blind_s": 1.5,
+  "no_hand_s": 1.5,
+  "agree": 0.7,
+  "min_conf": 0.5,
+  "swap_mm": 35.0,
+  "same_mm": 15.0,
+  "hand_margin": 10.0
+ },
+ "match_window_s": 1.0,
+ "run_seconds": 23.7,
+ "honest_rounds": 100,
+ "honest_rounds_with_odd_moves": 67,
+ "cheat_rounds": 100,
+ "caught": 100,
+ "caught_percent": 100.0,
+ "by_cheat": {
+  "late_chip_added": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "late_chip_removed": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "card_swap": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "overpay": {
+   "planted": 17,
+   "caught": 17,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "underpay": {
+   "planted": 16,
+   "caught": 16,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  },
+  "loss_not_collected": {
+   "planted": 16,
+   "caught": 16,
+   "wrong_type_spot_or_time": 0,
+   "missed": 0
+  }
+ },
+ "false_alarms": 0,
+ "false_alarms_per_100_honest_rounds": 0.0,
+ "extra_alerts_in_cheat_rounds": 0,
+ "honest_rounds_with_a_note": 4,
+ "t_event_error_s": {
+  "n": 100,
+  "median": 0.0,
+  "p95": 0.067,
+  "max": 1.0,
+  "earliest": 0.0,
+  "latest": 1.0,
+  "within_0.1_s": 99,
+  "within_0.2_s": 99
+ },
+ "alert_delay_s": {
+  "median": 1.07,
+  "max": 3.5
+ },
+ "failures": [],
+ "false_alarm_list": [],
+ "extra_alert_list": []
+}

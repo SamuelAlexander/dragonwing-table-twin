@@ -1,0 +1,18 @@
+{
+ "video": "gate2_b.mp4 (150 generated tables, seeds 960000 on, knoll, spatz and 4 dev decks)",
+ "board": "gate2_board_second.jsonl",
+ "checkpoint": "runs/gates2/last.pth",
+ "frames": 150,
+ "board_frames": 150,
+ "float_boxes": 3609,
+ "matched_same_class": 0.9992,
+ "matched_any_class": 0.9992,
+ "most_board_boxes_in_a_frame": 50,
+ "mean_score_change": -0.0078,
+ "missed_classes": {
+  "KD": 1,
+  "KH": 1,
+  "back": 1
+ },
+ "note": "w8a8 model exported 25 Dec 2026; fps 54.15, smoke grade; 322 of 322 nodes on the NPU"
+}

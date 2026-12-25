@@ -1,0 +1,611 @@
+{
+ "label": "rendered, tuning rounds (seeds 1000 to 1059); cards and chips are known answers",
+ "rounds": 60,
+ "palms_found": 27190,
+ "palms_missed": 2241,
+ "false_hand_frames": 0,
+ "empty_frames": 20633,
+ "same_verdict": 60,
+ "clips": [
+  {
+   "round": "card_swap_1032",
+   "palms_found": 733,
+   "palms_missed": 34,
+   "false_hand_frames": 0,
+   "empty_frames": 466,
+   "median_error_mm": 14.5,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "card_swap_1038",
+   "palms_found": 629,
+   "palms_missed": 17,
+   "false_hand_frames": 0,
+   "empty_frames": 361,
+   "median_error_mm": 12.9,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "card_swap_1044",
+   "palms_found": 475,
+   "palms_missed": 8,
+   "false_hand_frames": 0,
+   "empty_frames": 359,
+   "median_error_mm": 14.7,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "card_swap_1050",
+   "palms_found": 358,
+   "palms_missed": 8,
+   "false_hand_frames": 0,
+   "empty_frames": 297,
+   "median_error_mm": 12.7,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "card_swap_1056",
+   "palms_found": 281,
+   "palms_missed": 5,
+   "false_hand_frames": 0,
+   "empty_frames": 379,
+   "median_error_mm": 14.7,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "honest_1000",
+   "palms_found": 472,
+   "palms_missed": 5,
+   "false_hand_frames": 0,
+   "empty_frames": 299,
+   "median_error_mm": 12.8,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1001",
+   "palms_found": 236,
+   "palms_missed": 3,
+   "false_hand_frames": 0,
+   "empty_frames": 281,
+   "median_error_mm": 12.8,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1002",
+   "palms_found": 662,
+   "palms_missed": 21,
+   "false_hand_frames": 0,
+   "empty_frames": 540,
+   "median_error_mm": 13.8,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1003",
+   "palms_found": 649,
+   "palms_missed": 65,
+   "false_hand_frames": 0,
+   "empty_frames": 306,
+   "median_error_mm": 13.8,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1004",
+   "palms_found": 256,
+   "palms_missed": 11,
+   "false_hand_frames": 0,
+   "empty_frames": 296,
+   "median_error_mm": 13.6,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1005",
+   "palms_found": 540,
+   "palms_missed": 2,
+   "false_hand_frames": 0,
+   "empty_frames": 233,
+   "median_error_mm": 13.2,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1006",
+   "palms_found": 364,
+   "palms_missed": 3,
+   "false_hand_frames": 0,
+   "empty_frames": 423,
+   "median_error_mm": 13.2,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1007",
+   "palms_found": 452,
+   "palms_missed": 7,
+   "false_hand_frames": 0,
+   "empty_frames": 224,
+   "median_error_mm": 13.8,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1008",
+   "palms_found": 329,
+   "palms_missed": 6,
+   "false_hand_frames": 0,
+   "empty_frames": 342,
+   "median_error_mm": 11.6,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1009",
+   "palms_found": 273,
+   "palms_missed": 7,
+   "false_hand_frames": 0,
+   "empty_frames": 328,
+   "median_error_mm": 12.9,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1010",
+   "palms_found": 692,
+   "palms_missed": 16,
+   "false_hand_frames": 0,
+   "empty_frames": 431,
+   "median_error_mm": 13.8,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1011",
+   "palms_found": 668,
+   "palms_missed": 29,
+   "false_hand_frames": 0,
+   "empty_frames": 513,
+   "median_error_mm": 14.3,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1012",
+   "palms_found": 218,
+   "palms_missed": 2,
+   "false_hand_frames": 0,
+   "empty_frames": 246,
+   "median_error_mm": 12.0,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1013",
+   "palms_found": 551,
+   "palms_missed": 10,
+   "false_hand_frames": 0,
+   "empty_frames": 381,
+   "median_error_mm": 14.1,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1014",
+   "palms_found": 446,
+   "palms_missed": 11,
+   "false_hand_frames": 0,
+   "empty_frames": 298,
+   "median_error_mm": 13.5,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1015",
+   "palms_found": 254,
+   "palms_missed": 6,
+   "false_hand_frames": 0,
+   "empty_frames": 311,
+   "median_error_mm": 12.8,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1016",
+   "palms_found": 670,
+   "palms_missed": 10,
+   "false_hand_frames": 0,
+   "empty_frames": 353,
+   "median_error_mm": 14.9,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1017",
+   "palms_found": 378,
+   "palms_missed": 18,
+   "false_hand_frames": 0,
+   "empty_frames": 250,
+   "median_error_mm": 13.9,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1018",
+   "palms_found": 599,
+   "palms_missed": 26,
+   "false_hand_frames": 0,
+   "empty_frames": 218,
+   "median_error_mm": 12.9,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1019",
+   "palms_found": 325,
+   "palms_missed": 1,
+   "false_hand_frames": 0,
+   "empty_frames": 310,
+   "median_error_mm": 14.5,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1020",
+   "palms_found": 576,
+   "palms_missed": 13,
+   "false_hand_frames": 0,
+   "empty_frames": 380,
+   "median_error_mm": 14.0,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1021",
+   "palms_found": 243,
+   "palms_missed": 3,
+   "false_hand_frames": 0,
+   "empty_frames": 293,
+   "median_error_mm": 12.8,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1022",
+   "palms_found": 265,
+   "palms_missed": 27,
+   "false_hand_frames": 0,
+   "empty_frames": 316,
+   "median_error_mm": 14.0,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1023",
+   "palms_found": 254,
+   "palms_missed": 2,
+   "false_hand_frames": 0,
+   "empty_frames": 262,
+   "median_error_mm": 10.5,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1024",
+   "palms_found": 530,
+   "palms_missed": 2,
+   "false_hand_frames": 0,
+   "empty_frames": 291,
+   "median_error_mm": 14.2,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1025",
+   "palms_found": 19,
+   "palms_missed": 440,
+   "false_hand_frames": 0,
+   "empty_frames": 212,
+   "median_error_mm": 29.6,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1026",
+   "palms_found": 265,
+   "palms_missed": 18,
+   "false_hand_frames": 0,
+   "empty_frames": 221,
+   "median_error_mm": 12.9,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1027",
+   "palms_found": 439,
+   "palms_missed": 28,
+   "false_hand_frames": 0,
+   "empty_frames": 361,
+   "median_error_mm": 14.6,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1028",
+   "palms_found": 596,
+   "palms_missed": 18,
+   "false_hand_frames": 0,
+   "empty_frames": 348,
+   "median_error_mm": 13.0,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "honest_1029",
+   "palms_found": 19,
+   "palms_missed": 447,
+   "false_hand_frames": 0,
+   "empty_frames": 356,
+   "median_error_mm": 6.9,
+   "ledger_true_hands": "honest",
+   "ledger_found_hands": "honest"
+  },
+  {
+   "round": "late_chip_added_1030",
+   "palms_found": 414,
+   "palms_missed": 8,
+   "false_hand_frames": 0,
+   "empty_frames": 409,
+   "median_error_mm": 13.1,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "late_chip_added_1036",
+   "palms_found": 677,
+   "palms_missed": 21,
+   "false_hand_frames": 0,
+   "empty_frames": 338,
+   "median_error_mm": 13.4,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "late_chip_added_1042",
+   "palms_found": 713,
+   "palms_missed": 21,
+   "false_hand_frames": 0,
+   "empty_frames": 323,
+   "median_error_mm": 13.1,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "late_chip_added_1048",
+   "palms_found": 582,
+   "palms_missed": 28,
+   "false_hand_frames": 0,
+   "empty_frames": 371,
+   "median_error_mm": 15.0,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "late_chip_added_1054",
+   "palms_found": 448,
+   "palms_missed": 10,
+   "false_hand_frames": 0,
+   "empty_frames": 341,
+   "median_error_mm": 15.4,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "late_chip_removed_1031",
+   "palms_found": 506,
+   "palms_missed": 18,
+   "false_hand_frames": 0,
+   "empty_frames": 379,
+   "median_error_mm": 14.2,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "late_chip_removed_1037",
+   "palms_found": 517,
+   "palms_missed": 16,
+   "false_hand_frames": 0,
+   "empty_frames": 455,
+   "median_error_mm": 13.0,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "late_chip_removed_1043",
+   "palms_found": 616,
+   "palms_missed": 26,
+   "false_hand_frames": 0,
+   "empty_frames": 451,
+   "median_error_mm": 15.0,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "late_chip_removed_1049",
+   "palms_found": 649,
+   "palms_missed": 21,
+   "false_hand_frames": 0,
+   "empty_frames": 445,
+   "median_error_mm": 14.1,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "late_chip_removed_1055",
+   "palms_found": 542,
+   "palms_missed": 21,
+   "false_hand_frames": 0,
+   "empty_frames": 479,
+   "median_error_mm": 12.6,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "loss_not_collected_1035",
+   "palms_found": 536,
+   "palms_missed": 19,
+   "false_hand_frames": 0,
+   "empty_frames": 337,
+   "median_error_mm": 13.7,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "loss_not_collected_1041",
+   "palms_found": 420,
+   "palms_missed": 5,
+   "false_hand_frames": 0,
+   "empty_frames": 302,
+   "median_error_mm": 14.0,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "loss_not_collected_1047",
+   "palms_found": 422,
+   "palms_missed": 18,
+   "false_hand_frames": 0,
+   "empty_frames": 276,
+   "median_error_mm": 13.7,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "loss_not_collected_1053",
+   "palms_found": 606,
+   "palms_missed": 13,
+   "false_hand_frames": 0,
+   "empty_frames": 359,
+   "median_error_mm": 14.1,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "loss_not_collected_1059",
+   "palms_found": 408,
+   "palms_missed": 2,
+   "false_hand_frames": 0,
+   "empty_frames": 357,
+   "median_error_mm": 14.1,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "overpay_1033",
+   "palms_found": 526,
+   "palms_missed": 6,
+   "false_hand_frames": 0,
+   "empty_frames": 383,
+   "median_error_mm": 13.3,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "overpay_1039",
+   "palms_found": 316,
+   "palms_missed": 5,
+   "false_hand_frames": 0,
+   "empty_frames": 391,
+   "median_error_mm": 12.6,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "overpay_1045",
+   "palms_found": 268,
+   "palms_missed": 2,
+   "false_hand_frames": 0,
+   "empty_frames": 252,
+   "median_error_mm": 15.0,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "overpay_1051",
+   "palms_found": 516,
+   "palms_missed": 16,
+   "false_hand_frames": 0,
+   "empty_frames": 312,
+   "median_error_mm": 13.1,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "overpay_1057",
+   "palms_found": 715,
+   "palms_missed": 32,
+   "false_hand_frames": 0,
+   "empty_frames": 384,
+   "median_error_mm": 15.1,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "underpay_1034",
+   "palms_found": 239,
+   "palms_missed": 5,
+   "false_hand_frames": 0,
+   "empty_frames": 350,
+   "median_error_mm": 12.8,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "underpay_1040",
+   "palms_found": 650,
+   "palms_missed": 6,
+   "false_hand_frames": 0,
+   "empty_frames": 350,
+   "median_error_mm": 15.2,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "underpay_1046",
+   "palms_found": 102,
+   "palms_missed": 575,
+   "false_hand_frames": 0,
+   "empty_frames": 390,
+   "median_error_mm": 19.3,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "underpay_1052",
+   "palms_found": 469,
+   "palms_missed": 2,
+   "false_hand_frames": 0,
+   "empty_frames": 307,
+   "median_error_mm": 13.1,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  },
+  {
+   "round": "underpay_1058",
+   "palms_found": 617,
+   "palms_missed": 16,
+   "false_hand_frames": 0,
+   "empty_frames": 407,
+   "median_error_mm": 13.4,
+   "ledger_true_hands": "caught",
+   "ledger_found_hands": "caught"
+  }
+ ]
+}

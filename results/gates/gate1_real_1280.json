@@ -1,0 +1,27 @@
+{
+ "checkpoint": "runs/s/last.pth",
+ "photos": 128,
+ "size": [
+  1280,
+  960
+ ],
+ "conf": 0.4,
+ "cards": 555,
+ "found": 0.4847,
+ "wrong_reads": 61,
+ "wrong_per_card": 0.1099,
+ "missed": {
+  "8H": 11,
+  "8C": 11,
+  "3S": 10,
+  "3H": 9,
+  "2H": 8,
+  "5H": 8,
+  "5D": 8,
+  "3C": 8,
+  "2C": 8,
+  "7C": 8,
+  "5C": 8,
+  "9C": 8
+ }
+}

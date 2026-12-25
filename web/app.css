@@ -1,0 +1,111 @@
+/* Live: the camera fills the screen, the drawn table sits in its corner. Rewind: side by side. */
+@font-face { font-family: Montserrat; src: url("fonts/Montserrat-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: Montserrat; src: url("fonts/Montserrat-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: Montserrat; src: url("fonts/Montserrat-ExtraBold.ttf"); font-weight: 800; }
+
+:root {
+  --ink: #0D1715; --line: #314A45; --text: #F2F4EE; --text-2: #ACBEB9;
+  --alert: #F0343A; --alert-fill: #B21820;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--ink); overflow: hidden; }
+#stage { position: absolute; width: 1920px; height: 1080px; overflow: hidden; transform-origin: 0 0;
+  background: var(--ink); color: var(--text); font: 600 22px/1.2 Montserrat, sans-serif; }
+#stage > *, #camera > *, #table > *, header > * { position: absolute; }
+svg { display: block; font-family: Montserrat, sans-serif; }
+[hidden] { display: none !important; }
+
+.tag { left: 0; top: 0; background: var(--ink); padding: 6px 10px; font-size: 18px; }
+.plate { background: var(--ink); color: var(--text-2); padding: 8px 14px; }
+.alert { background: var(--alert-fill); font-weight: 700; font-size: 34px; line-height: 42px; padding: 10px 18px; white-space: pre; }
+
+/* ---- live */
+#camera { left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+#stream, #marks { left: 0; top: 0; width: 100%; height: 100%; }
+#table { left: 1240px; top: 40px; width: 646px; height: 362px; border: 3px solid var(--ink); }
+#twin { width: 100%; height: 100%; }
+#table .tag, header, #timeline, #back, #close { display: none; }
+#note { right: 34px; top: 414px; }
+/* what kind of picture it is: tiny, no box */
+#input { left: 24px; bottom: 16px; font-size: 16px; line-height: 20px; color: rgb(255 255 255 / 60%); text-shadow: 0 0 6px rgb(0 0 0 / 70%); }
+
+button { font: inherit; color: var(--text); background: var(--ink); border: 0; padding: 8px 14px; cursor: pointer; }
+button:hover { background: var(--line); }
+kbd { font: inherit; color: var(--text-2); margin-left: 8px; }
+#replay { left: 0; top: 50px; }
+
+/* ---- rewind */
+.rewind header, .rewind #timeline, .rewind #back, .rewind #table .tag { display: block; }
+.rewind #replay, .rewind #live-chip, .rewind #note { display: none; }
+#title { left: 60px; top: 70px; font-size: 84px; font-weight: 800; line-height: 1; white-space: nowrap; }
+#sentence { left: 60px; top: 172px; font-size: 40px; line-height: 1.2; white-space: nowrap; }
+#chip { right: -1860px; top: 82px; }
+header { left: 0; top: 0; }
+#pace { right: -1860px; top: 184px; color: var(--text-2); white-space: nowrap; }
+.rewind #camera { left: 60px; top: 270px; width: 890px; height: 500px; }
+.rewind #table { left: 970px; top: 270px; width: 890px; height: 494px; border: 0; }
+/* with close-ups: the two pictures shrink together and a third column holds before and after */
+.rewind.close #camera, .rewind.close #table { width: 715px; height: 402px; top: 300px; }
+.rewind.close #table { left: 795px; height: 397px; }
+.rewind.close #close { display: block; left: 1530px; top: 300px; width: 330px; height: 402px; }
+#close figure { position: absolute; left: 0; width: 330px; height: 194px; overflow: hidden; margin: 0; border: 4px solid var(--line); }
+#close .now { top: 208px; border-color: var(--alert); }
+#close img { position: absolute; left: 0; top: 0; width: 322px; }
+#close figcaption, #close b { position: absolute; left: 0; background: var(--ink); padding: 5px 12px; }
+#close figcaption { top: 0; color: var(--text-2); font-size: 20px; }
+#close b { bottom: 0; font-size: 30px; font-weight: 800; }
+#timeline { left: 0; top: 800px; width: 1920px; height: 160px; }
+#back { left: 60px; top: 992px; background: var(--line); }
+
+/* ---- the question before the rewind, and no buttons in a recording */
+#question { left: 50%; top: 50%; transform: translate(-50%, -50%); background: var(--ink); padding: 26px 48px;
+  font-size: 104px; font-weight: 800; line-height: 1.05; white-space: nowrap; z-index: 2; }
+.still #replay, .still #back { display: none !important; }
+
+/* ---- other shapes, for videos. 4:3: the drawn table under the camera; the rewind keeps camera and close-ups */
+[data-shape="4x3"] #camera { width: 1440px; height: 810px; }
+[data-shape="4x3"] #table { left: 60px; top: 826px; width: 432px; height: 240px; border: 0; }
+[data-shape="4x3"] #note { right: auto; left: 520px; top: 850px; }
+[data-shape="4x3"] #question { left: 980px; top: 940px; font-size: 96px; padding: 0; }
+[data-shape="4x3"] #input { bottom: 286px; }
+[data-shape="4x3"] :is(#chip, #pace) { right: -1380px; }
+[data-shape="4x3"] #title { top: 60px; }
+[data-shape="4x3"] #sentence { top: 158px; font-size: 38px; }
+[data-shape="4x3"] #pace { display: none; }
+[data-shape="4x3"] .rewind.close #camera, [data-shape="4x3"] .rewind.close #table { width: 860px; height: 484px; top: 250px; }
+[data-shape="4x3"] .rewind #table { display: none; }
+[data-shape="4x3"] .rewind.close #close { left: 940px; top: 250px; width: 440px; height: 484px; }
+[data-shape="4x3"] #close figure { width: 440px; height: 235px; }
+[data-shape="4x3"] #close .now { top: 249px; }
+[data-shape="4x3"] #close img { width: 432px; top: -16px; }
+[data-shape="4x3"] #timeline { width: 1440px; top: 800px; }
+[data-shape="4x3"] .rewind #input { bottom: 24px; left: 60px; }
+
+/* 4:5 and 9:16: camera, drawn table, words from top to bottom. 9:16 keeps clear of the apps' own buttons */
+:is([data-shape="4x5"], [data-shape="9x16"]) { --top: 0px; --left: 60px; --wide: 960px; }
+[data-shape="9x16"] { --top: 220px; --wide: 880px; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #camera { width: 1080px; height: 608px; top: var(--top); }
+:is([data-shape="4x5"], [data-shape="9x16"]) #table { left: var(--left); top: calc(var(--top) + 632px); width: var(--wide);
+  height: calc(var(--wide) * 5 / 9); border: 0; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #note { right: auto; left: 46px; top: calc(var(--top) + 1170px); }
+:is([data-shape="4x5"], [data-shape="9x16"]) #question { left: var(--left); top: calc(var(--top) + 1240px); transform: translateY(-50%);
+  padding: 0; font-size: 100px; }
+[data-shape="9x16"] #question { top: 1420px; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #input { bottom: auto; top: calc(var(--top) + 576px); }
+:is([data-shape="4x5"], [data-shape="9x16"]) #pace { display: none; }
+:is([data-shape="4x5"], [data-shape="9x16"]) header { top: var(--top); width: 1080px; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #title { top: 50px; font-size: 92px; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #chip { right: auto; left: 60px; top: 262px; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #sentence { top: 154px; font-size: 38px; width: var(--wide); white-space: normal; }
+:is([data-shape="4x5"], [data-shape="9x16"]) .rewind #table { display: none; }
+:is([data-shape="4x5"], [data-shape="9x16"]) .rewind.close #camera { left: var(--left); top: calc(var(--top) + 344px); width: var(--wide);
+  height: calc(var(--wide) * 9 / 16); }
+:is([data-shape="4x5"], [data-shape="9x16"]) .rewind.close #close { left: var(--left); top: calc(var(--top) + 364px + var(--wide) * 9 / 16);
+  width: var(--wide); height: 290px; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #close figure { width: calc(var(--wide) / 2 - 10px); height: 282px; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #close .now { left: calc(var(--wide) / 2 + 10px); top: 0; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #close img { width: 100%; height: 100%; object-fit: cover; }
+:is([data-shape="4x5"], [data-shape="9x16"]) #timeline { left: calc(var(--left) - 34px); width: calc(var(--wide) + 68px); height: 160px;
+  top: calc(var(--top) + 650px + var(--wide) * 9 / 16); }
+:is([data-shape="4x5"], [data-shape="9x16"]) .rewind #input { left: calc(var(--left) + 16px); top: calc(var(--top) + 314px + var(--wide) * 9 / 16); }
+:is([data-shape="4x5"], [data-shape="9x16"]) #timeline { left: calc(var(--left) - 60px); width: calc(var(--wide) + 120px); }

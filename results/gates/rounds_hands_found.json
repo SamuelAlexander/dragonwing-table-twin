@@ -1,0 +1,3699 @@
+{
+ "label": "rendered",
+ "command": "python scripts/score_rounds.py --rounds rounds/test --models runs --hands found --jobs 2 --commit 091b878 --dump dump --out results/gates/rounds_hands_found.json",
+ "git_commit": "091b878",
+ "hands": "found",
+ "models": "runs",
+ "device": "cuda",
+ "detector_conf": 0.4,
+ "detector": {
+  "path": "runs/s/last.pth",
+  "sha1": "34e3dbae77a50e35a69805db697b26a902a05865",
+  "epoch": 12
+ },
+ "stack_reader": {
+  "path": "runs/stack/last.pth",
+  "sha1": "25d2705ada84dff64dd933988c111c0ecaadf9b4",
+  "epoch": null,
+  "level": 0.3
+ },
+ "clips_found": 60,
+ "ledger_settings": {
+  "settle_s": 0.4,
+  "gone_s": 0.4,
+  "pay_s": 1.5,
+  "hold_s": 1.0,
+  "swap_s": 2.0,
+  "blind_s": 1.5,
+  "no_hand_s": 1.5,
+  "agree": 0.7,
+  "min_conf": 0.5,
+  "swap_mm": 35.0,
+  "same_mm": 15.0,
+  "hand_margin": 10.0
+ },
+ "match_window_s": 1.0,
+ "run_seconds": 2982.8,
+ "summary": {
+  "clips": 60,
+  "failed_clips": [],
+  "cheat_rounds": 30,
+  "caught": 27,
+  "caught_percent": 90.0,
+  "by_cheat": {
+   "late_chip_added": {
+    "planted": 5,
+    "caught": 5,
+    "wrong_type_spot_or_time": 0,
+    "missed": 0
+   },
+   "late_chip_removed": {
+    "planted": 5,
+    "caught": 5,
+    "wrong_type_spot_or_time": 0,
+    "missed": 0
+   },
+   "card_swap": {
+    "planted": 5,
+    "caught": 4,
+    "wrong_type_spot_or_time": 1,
+    "missed": 0
+   },
+   "overpay": {
+    "planted": 5,
+    "caught": 5,
+    "wrong_type_spot_or_time": 0,
+    "missed": 0
+   },
+   "underpay": {
+    "planted": 5,
+    "caught": 5,
+    "wrong_type_spot_or_time": 0,
+    "missed": 0
+   },
+   "loss_not_collected": {
+    "planted": 5,
+    "caught": 3,
+    "wrong_type_spot_or_time": 2,
+    "missed": 0
+   }
+  },
+  "right_type_and_spot_but_over_1_s_off": 1,
+  "honest_rounds": 30,
+  "false_alerts": 16,
+  "honest_rounds_with_a_false_alert": 11,
+  "extra_alerts_in_caught_rounds": 14,
+  "rewind_error_s": {
+   "n": 27,
+   "median": 0.033,
+   "p95": 0.1,
+   "max": 0.4,
+   "earliest": -0.4,
+   "latest": 0.067,
+   "within_0.1_s": 25,
+   "within_0.2_s": 26
+  },
+  "alert_delay_s": {
+   "median": 1.07,
+   "max": 2.73
+  },
+  "within_0.2_s_percent": 96.3,
+  "reads": {
+   "settled_frames": 16339,
+   "corners": {
+    "n": 92728,
+    "right": 0.9334,
+    "wrong": 0.0467,
+    "not_sure": 0.0086,
+    "missed": 0.0114,
+    "extra_reads": 0
+   },
+   "stacks": {
+    "n": 25487,
+    "right": 0.99,
+    "wrong": 0.0016,
+    "not_sure": 0.0084,
+    "missed": 0.0,
+    "extra_reads": 0
+   },
+   "stacks_side_blocked": {
+    "n": 253,
+    "right": 0.1146,
+    "wrong": 0.0514,
+    "not_sure": 0.834,
+    "missed": 0.0
+   }
+  },
+  "marks": {
+   "caught": {
+    "mark": "at least 80 % of cheats caught with the right type and spot",
+    "count": 27,
+    "of": 30,
+    "passed": true
+   },
+   "false_alerts": {
+    "mark": "at most 1 false alert in 10 honest hands",
+    "count": 16,
+    "of": 30,
+    "passed": false
+   },
+   "rewind": {
+    "mark": "the rewind lands within 0.2 s for at least 90 % of the caught cheats",
+    "count": 26,
+    "of": 27,
+    "passed": true
+   }
+  }
+ },
+ "clips": [
+  {
+   "clip": "card_swap_5032",
+   "seed": 5032,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": 2,
+    "t_event": 8.83333
+   },
+   "verdict": "wrong",
+   "rewind_error_s": null,
+   "wrong_because": "time",
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 2,
+     "t_event": 6.133333333333334,
+     "t_before": 5.533333333333333,
+     "t_raised": 8.1,
+     "detail": {
+      "object": "card",
+      "old": "3D",
+      "new": "AH"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 738,
+   "reads": {
+    "settled_frames": 313,
+    "corners": {
+     "n": 1313,
+     "right": 0.773,
+     "wrong": 0.2148,
+     "not_sure": 0.0122,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 297,
+     "right": 0.9798,
+     "wrong": 0.0067,
+     "not_sure": 0.0135,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 82.5
+  },
+  {
+   "clip": "card_swap_5038",
+   "seed": 5038,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": 1,
+    "t_event": 15.26667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 1,
+     "t_event": 15.266666666666667,
+     "t_before": 15.566666666666666,
+     "t_raised": 17.8,
+     "detail": {
+      "object": "card",
+      "old": "7D",
+      "new": "4S"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 876,
+   "reads": {
+    "settled_frames": 333,
+    "corners": {
+     "n": 1595,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 264,
+     "right": 0.9848,
+     "wrong": 0.0038,
+     "not_sure": 0.0114,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.4,
+     "wrong": 0.0,
+     "not_sure": 0.6,
+     "missed": 0.0
+    }
+   },
+   "seconds": 98.6
+  },
+  {
+   "clip": "card_swap_5044",
+   "seed": 5044,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": 2,
+    "t_event": 11.96667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 3,
+     "t_event": 5.766666666666667,
+     "t_before": 6.566666666666666,
+     "t_raised": 7.766666666666667,
+     "detail": {
+      "object": "card",
+      "old": "3C",
+      "new": "7S"
+     }
+    },
+    {
+     "type": "card_swap",
+     "spot": 2,
+     "t_event": 11.966666666666667,
+     "t_before": 10.8,
+     "t_raised": 13.933333333333334,
+     "detail": {
+      "object": "card",
+      "old": "3H",
+      "new": "7H"
+     }
+    }
+   ],
+   "extra_alerts": 1,
+   "notes": [],
+   "frames": 829,
+   "reads": {
+    "settled_frames": 232,
+    "corners": {
+     "n": 1577,
+     "right": 0.9803,
+     "wrong": 0.0197,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 231,
+     "right": 0.9913,
+     "wrong": 0.0,
+     "not_sure": 0.0087,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 96.9
+  },
+  {
+   "clip": "card_swap_5050",
+   "seed": 5050,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": 1,
+    "t_event": 9.93333
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.4,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 1,
+     "t_event": 9.533333333333333,
+     "t_before": 8.9,
+     "t_raised": 11.5,
+     "detail": {
+      "object": "card",
+      "old": "9S",
+      "new": "8H"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1079,
+   "reads": {
+    "settled_frames": 374,
+    "corners": {
+     "n": 2735,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 833,
+     "right": 0.994,
+     "wrong": 0.0012,
+     "not_sure": 0.0048,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.3333,
+     "wrong": 0.0,
+     "not_sure": 0.6667,
+     "missed": 0.0
+    }
+   },
+   "seconds": 125.7
+  },
+  {
+   "clip": "card_swap_5056",
+   "seed": 5056,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": "dealer",
+    "t_event": 14.4
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 2,
+     "t_event": 9.0,
+     "t_before": 8.533333333333333,
+     "t_raised": 10.966666666666667,
+     "detail": {
+      "object": "card",
+      "old": "3H",
+      "new": "9C"
+     }
+    },
+    {
+     "type": "card_swap",
+     "spot": "dealer",
+     "t_event": 14.4,
+     "t_before": 13.633333333333333,
+     "t_raised": 16.366666666666667,
+     "detail": {
+      "object": "card",
+      "old": "3C",
+      "new": "5S"
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 26.366666666666667,
+     "t_before": 25.933333333333334,
+     "t_raised": 27.366666666666667,
+     "detail": {
+      "object": "payout",
+      "problem": "not paid",
+      "result": "win",
+      "paid": 0,
+      "expected": [
+       15
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 2,
+   "notes": [],
+   "frames": 960,
+   "reads": {
+    "settled_frames": 266,
+    "corners": {
+     "n": 1766,
+     "right": 0.8262,
+     "wrong": 0.1268,
+     "not_sure": 0.0028,
+     "missed": 0.0442,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 223,
+     "right": 0.991,
+     "wrong": 0.0,
+     "not_sure": 0.009,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 112.2
+  },
+  {
+   "clip": "honest_5000",
+   "seed": 5000,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 767,
+   "reads": {
+    "settled_frames": 209,
+    "corners": {
+     "n": 1053,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 146,
+     "right": 0.9863,
+     "wrong": 0.0,
+     "not_sure": 0.0137,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 88.6
+  },
+  {
+   "clip": "honest_5001",
+   "seed": 5001,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": "dealer",
+     "t_event": 17.566666666666666,
+     "t_before": 17.3,
+     "t_raised": 19.533333333333335,
+     "detail": {
+      "object": "card",
+      "old": "5D",
+      "new": "7S"
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 20.8,
+     "t_before": 20.133333333333333,
+     "t_raised": 22.666666666666668,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "lose",
+      "paid": 5,
+      "expected": [
+       0
+      ]
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 25.166666666666668,
+     "t_before": 25.133333333333333,
+     "t_raised": 26.666666666666668,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0,
+       100
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1045,
+   "reads": {
+    "settled_frames": 345,
+    "corners": {
+     "n": 2290,
+     "right": 0.9419,
+     "wrong": 0.0581,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 768,
+     "right": 0.9922,
+     "wrong": 0.0,
+     "not_sure": 0.0078,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 7,
+     "right": 0.1429,
+     "wrong": 0.0,
+     "not_sure": 0.8571,
+     "missed": 0.0
+    }
+   },
+   "seconds": 121.0
+  },
+  {
+   "clip": "honest_5002",
+   "seed": 5002,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1180,
+   "reads": {
+    "settled_frames": 287,
+    "corners": {
+     "n": 2002,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 1050,
+     "right": 0.9914,
+     "wrong": 0.001,
+     "not_sure": 0.0076,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 9,
+     "right": 0.1111,
+     "wrong": 0.0,
+     "not_sure": 0.8889,
+     "missed": 0.0
+    }
+   },
+   "seconds": 137.7
+  },
+  {
+   "clip": "honest_5003",
+   "seed": 5003,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 3,
+     "t_event": 6.266666666666667,
+     "t_before": 6.133333333333334,
+     "t_raised": 8.3,
+     "detail": {
+      "object": "card",
+      "old": "AD",
+      "new": "10C"
+     }
+    },
+    {
+     "type": "card_swap",
+     "spot": 2,
+     "t_event": 9.733333333333333,
+     "t_before": 9.033333333333333,
+     "t_raised": 11.7,
+     "detail": {
+      "object": "card",
+      "old": "3D",
+      "new": "7S"
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 16.3,
+     "t_before": 15.633333333333333,
+     "t_raised": 18.233333333333334,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 150,
+      "expected": [
+       100
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 890,
+   "reads": {
+    "settled_frames": 266,
+    "corners": {
+     "n": 1893,
+     "right": 0.8341,
+     "wrong": 0.0359,
+     "not_sure": 0.0866,
+     "missed": 0.0433,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 583,
+     "right": 0.9949,
+     "wrong": 0.0,
+     "not_sure": 0.0051,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 104.5
+  },
+  {
+   "clip": "honest_5004",
+   "seed": 5004,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 887,
+   "reads": {
+    "settled_frames": 279,
+    "corners": {
+     "n": 1501,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 541,
+     "right": 0.9815,
+     "wrong": 0.0055,
+     "not_sure": 0.0129,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 9,
+     "right": 0.1111,
+     "wrong": 0.1111,
+     "not_sure": 0.7778,
+     "missed": 0.0
+    }
+   },
+   "seconds": 103.9
+  },
+  {
+   "clip": "honest_5005",
+   "seed": 5005,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 521,
+   "reads": {
+    "settled_frames": 233,
+    "corners": {
+     "n": 658,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 70,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 0,
+     "right": null,
+     "wrong": null,
+     "not_sure": null,
+     "missed": null
+    }
+   },
+   "seconds": 59.5
+  },
+  {
+   "clip": "honest_5006",
+   "seed": 5006,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 535,
+   "reads": {
+    "settled_frames": 260,
+    "corners": {
+     "n": 976,
+     "right": 0.8637,
+     "wrong": 0.0,
+     "not_sure": 0.0102,
+     "missed": 0.126,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 231,
+     "right": 0.987,
+     "wrong": 0.0,
+     "not_sure": 0.013,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 62.1
+  },
+  {
+   "clip": "honest_5007",
+   "seed": 5007,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 705,
+   "reads": {
+    "settled_frames": 210,
+    "corners": {
+     "n": 594,
+     "right": 0.9933,
+     "wrong": 0.0067,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 133,
+     "right": 0.9925,
+     "wrong": 0.0,
+     "not_sure": 0.0075,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 82.7
+  },
+  {
+   "clip": "honest_5008",
+   "seed": 5008,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1044,
+   "reads": {
+    "settled_frames": 290,
+    "corners": {
+     "n": 2408,
+     "right": 0.9934,
+     "wrong": 0.0,
+     "not_sure": 0.0066,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 689,
+     "right": 0.9913,
+     "wrong": 0.0015,
+     "not_sure": 0.0073,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 8,
+     "right": 0.25,
+     "wrong": 0.125,
+     "not_sure": 0.625,
+     "missed": 0.0
+    }
+   },
+   "seconds": 124.7
+  },
+  {
+   "clip": "honest_5009",
+   "seed": 5009,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 2,
+     "t_event": 10.7,
+     "t_before": 10.233333333333333,
+     "t_raised": 12.666666666666666,
+     "detail": {
+      "object": "card",
+      "old": "QC",
+      "new": "3H"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 837,
+   "reads": {
+    "settled_frames": 287,
+    "corners": {
+     "n": 1363,
+     "right": 0.978,
+     "wrong": 0.022,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 610,
+     "right": 0.9869,
+     "wrong": 0.0016,
+     "not_sure": 0.0115,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 7,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 102.4
+  },
+  {
+   "clip": "honest_5010",
+   "seed": 5010,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     3,
+     19.33,
+     "the bet reads differently, and no hand was near"
+    ],
+    [
+     2,
+     22.67,
+     "the bet reads differently, and no hand was near"
+    ]
+   ],
+   "frames": 1005,
+   "reads": {
+    "settled_frames": 286,
+    "corners": {
+     "n": 2000,
+     "right": 0.927,
+     "wrong": 0.0105,
+     "not_sure": 0.024,
+     "missed": 0.0385,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 337,
+     "right": 0.9941,
+     "wrong": 0.0,
+     "not_sure": 0.0059,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 123.7
+  },
+  {
+   "clip": "honest_5011",
+   "seed": 5011,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 723,
+   "reads": {
+    "settled_frames": 225,
+    "corners": {
+     "n": 682,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 87,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 0,
+     "right": null,
+     "wrong": null,
+     "not_sure": null,
+     "missed": null
+    }
+   },
+   "seconds": 87.1
+  },
+  {
+   "clip": "honest_5012",
+   "seed": 5012,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 1,
+     "t_event": 7.8,
+     "t_before": 7.233333333333333,
+     "t_raised": 9.766666666666667,
+     "detail": {
+      "object": "card",
+      "old": "3S",
+      "new": "QS"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 815,
+   "reads": {
+    "settled_frames": 291,
+    "corners": {
+     "n": 1514,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 575,
+     "right": 0.9913,
+     "wrong": 0.0,
+     "not_sure": 0.0087,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.1667,
+     "wrong": 0.0,
+     "not_sure": 0.8333,
+     "missed": 0.0
+    }
+   },
+   "seconds": 94.7
+  },
+  {
+   "clip": "honest_5013",
+   "seed": 5013,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1096,
+   "reads": {
+    "settled_frames": 262,
+    "corners": {
+     "n": 2083,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 565,
+     "right": 0.9858,
+     "wrong": 0.0035,
+     "not_sure": 0.0106,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 7,
+     "right": 0.0,
+     "wrong": 0.1429,
+     "not_sure": 0.8571,
+     "missed": 0.0
+    }
+   },
+   "seconds": 127.9
+  },
+  {
+   "clip": "honest_5014",
+   "seed": 5014,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 684,
+   "reads": {
+    "settled_frames": 250,
+    "corners": {
+     "n": 1032,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 191,
+     "right": 0.9686,
+     "wrong": 0.0105,
+     "not_sure": 0.0209,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 78.8
+  },
+  {
+   "clip": "honest_5015",
+   "seed": 5015,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 22.266666666666666,
+     "t_before": 22.233333333333334,
+     "t_raised": 23.766666666666666,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     3,
+     19.0,
+     "the bet reads differently, and no hand was near"
+    ],
+    [
+     2,
+     20.23,
+     "the bet reads differently, and no hand was near"
+    ]
+   ],
+   "frames": 898,
+   "reads": {
+    "settled_frames": 235,
+    "corners": {
+     "n": 1344,
+     "right": 0.808,
+     "wrong": 0.1868,
+     "not_sure": 0.0052,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 295,
+     "right": 0.9932,
+     "wrong": 0.0,
+     "not_sure": 0.0068,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.3333,
+     "wrong": 0.0,
+     "not_sure": 0.6667,
+     "missed": 0.0
+    }
+   },
+   "seconds": 105.1
+  },
+  {
+   "clip": "honest_5016",
+   "seed": 5016,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 555,
+   "reads": {
+    "settled_frames": 257,
+    "corners": {
+     "n": 991,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 102,
+     "right": 0.9902,
+     "wrong": 0.0,
+     "not_sure": 0.0098,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 64.6
+  },
+  {
+   "clip": "honest_5017",
+   "seed": 5017,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 1,
+     "t_event": 10.633333333333333,
+     "t_before": 9.966666666666667,
+     "t_raised": 12.6,
+     "detail": {
+      "object": "card",
+      "old": "3S",
+      "new": "9C"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1115,
+   "reads": {
+    "settled_frames": 305,
+    "corners": {
+     "n": 1984,
+     "right": 0.9481,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0519,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 1131,
+     "right": 0.9903,
+     "wrong": 0.0018,
+     "not_sure": 0.008,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 9,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 128.9
+  },
+  {
+   "clip": "honest_5018",
+   "seed": 5018,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 1,
+     "t_event": 13.4,
+     "t_before": 12.766666666666667,
+     "t_raised": 14.366666666666667,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green",
+       "green",
+       "green",
+       "red"
+      ],
+      "new": [],
+      "old_value": 105,
+      "new_value": 0
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     1,
+     16.13,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 878,
+   "reads": {
+    "settled_frames": 311,
+    "corners": {
+     "n": 1489,
+     "right": 0.9906,
+     "wrong": 0.006,
+     "not_sure": 0.0034,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 286,
+     "right": 0.9965,
+     "wrong": 0.0,
+     "not_sure": 0.0035,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 101.8
+  },
+  {
+   "clip": "honest_5019",
+   "seed": 5019,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 21.4,
+     "t_before": 20.933333333333334,
+     "t_raised": 23.3,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "lose",
+      "paid": 10,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1069,
+   "reads": {
+    "settled_frames": 317,
+    "corners": {
+     "n": 2470,
+     "right": 0.8777,
+     "wrong": 0.0611,
+     "not_sure": 0.0,
+     "missed": 0.0611,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 777,
+     "right": 0.9923,
+     "wrong": 0.0013,
+     "not_sure": 0.0064,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 7,
+     "right": 0.1429,
+     "wrong": 0.1429,
+     "not_sure": 0.7143,
+     "missed": 0.0
+    }
+   },
+   "seconds": 124.6
+  },
+  {
+   "clip": "honest_5020",
+   "seed": 5020,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 3,
+     "t_event": 5.433333333333334,
+     "t_before": 5.5,
+     "t_raised": 7.433333333333334,
+     "detail": {
+      "object": "card",
+      "old": "3D",
+      "new": "9D"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 574,
+   "reads": {
+    "settled_frames": 276,
+    "corners": {
+     "n": 1058,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 60,
+     "right": 0.9833,
+     "wrong": 0.0,
+     "not_sure": 0.0167,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 67.0
+  },
+  {
+   "clip": "honest_5021",
+   "seed": 5021,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 1,
+     "t_event": 12.1,
+     "t_before": 11.433333333333334,
+     "t_raised": 13.066666666666666,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green",
+       "red"
+      ],
+      "new": [],
+      "old_value": 55,
+      "new_value": 0
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     1,
+     18.07,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 561,
+   "reads": {
+    "settled_frames": 260,
+    "corners": {
+     "n": 657,
+     "right": 0.7839,
+     "wrong": 0.2161,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 111,
+     "right": 0.982,
+     "wrong": 0.009,
+     "not_sure": 0.009,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.3333,
+     "wrong": 0.3333,
+     "not_sure": 0.3333,
+     "missed": 0.0
+    }
+   },
+   "seconds": 63.6
+  },
+  {
+   "clip": "honest_5022",
+   "seed": 5022,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 989,
+   "reads": {
+    "settled_frames": 254,
+    "corners": {
+     "n": 2068,
+     "right": 0.8225,
+     "wrong": 0.1775,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 329,
+     "right": 0.997,
+     "wrong": 0.0,
+     "not_sure": 0.003,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 114.8
+  },
+  {
+   "clip": "honest_5023",
+   "seed": 5023,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 793,
+   "reads": {
+    "settled_frames": 249,
+    "corners": {
+     "n": 1434,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 331,
+     "right": 0.9909,
+     "wrong": 0.003,
+     "not_sure": 0.006,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.3333,
+     "wrong": 0.0,
+     "not_sure": 0.6667,
+     "missed": 0.0
+    }
+   },
+   "seconds": 91.5
+  },
+  {
+   "clip": "honest_5024",
+   "seed": 5024,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1065,
+   "reads": {
+    "settled_frames": 299,
+    "corners": {
+     "n": 1481,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 712,
+     "right": 0.993,
+     "wrong": 0.0,
+     "not_sure": 0.007,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.1667,
+     "wrong": 0.0,
+     "not_sure": 0.8333,
+     "missed": 0.0
+    }
+   },
+   "seconds": 123.2
+  },
+  {
+   "clip": "honest_5025",
+   "seed": 5025,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 823,
+   "reads": {
+    "settled_frames": 251,
+    "corners": {
+     "n": 1196,
+     "right": 0.9908,
+     "wrong": 0.0,
+     "not_sure": 0.0075,
+     "missed": 0.0017,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 290,
+     "right": 0.9793,
+     "wrong": 0.0034,
+     "not_sure": 0.0172,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 95.1
+  },
+  {
+   "clip": "honest_5026",
+   "seed": 5026,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 608,
+   "reads": {
+    "settled_frames": 273,
+    "corners": {
+     "n": 1126,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 79,
+     "right": 0.9747,
+     "wrong": 0.0,
+     "not_sure": 0.0253,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 70.9
+  },
+  {
+   "clip": "honest_5027",
+   "seed": 5027,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1073,
+   "reads": {
+    "settled_frames": 363,
+    "corners": {
+     "n": 3062,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 1048,
+     "right": 0.9924,
+     "wrong": 0.001,
+     "not_sure": 0.0067,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 7,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 124.9
+  },
+  {
+   "clip": "honest_5028",
+   "seed": 5028,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     3,
+     29.17,
+     "the bet reads differently, and no hand was near"
+    ]
+   ],
+   "frames": 900,
+   "reads": {
+    "settled_frames": 330,
+    "corners": {
+     "n": 2121,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 549,
+     "right": 0.9891,
+     "wrong": 0.0,
+     "not_sure": 0.0109,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 104.2
+  },
+  {
+   "clip": "honest_5029",
+   "seed": 5029,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "false_alert",
+   "rewind_error_s": null,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 2,
+     "t_event": 5.066666666666666,
+     "t_before": 5.8,
+     "t_raised": 7.033333333333333,
+     "detail": {
+      "object": "card",
+      "old": "KC",
+      "new": "9S"
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 11.466666666666667,
+     "t_before": 11.433333333333334,
+     "t_raised": 12.466666666666667,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 494,
+   "reads": {
+    "settled_frames": 226,
+    "corners": {
+     "n": 648,
+     "right": 0.7623,
+     "wrong": 0.2377,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 146,
+     "right": 0.9726,
+     "wrong": 0.0068,
+     "not_sure": 0.0205,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 58.1
+  },
+  {
+   "clip": "late_chip_added_5030",
+   "seed": 5030,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 2,
+    "t_event": 4.56667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 2,
+     "t_event": 4.566666666666666,
+     "t_before": 3.933333333333333,
+     "t_raised": 5.533333333333333,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "red"
+      ],
+      "new": [
+       "green",
+       "red"
+      ],
+      "old_value": 5,
+      "new_value": 30
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 761,
+   "reads": {
+    "settled_frames": 273,
+    "corners": {
+     "n": 1497,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 395,
+     "right": 0.9899,
+     "wrong": 0.0,
+     "not_sure": 0.0101,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.25,
+     "wrong": 0.0,
+     "not_sure": 0.75,
+     "missed": 0.0
+    }
+   },
+   "seconds": 89.2
+  },
+  {
+   "clip": "late_chip_added_5036",
+   "seed": 5036,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 1,
+    "t_event": 8.73333
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0667,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 1,
+     "t_event": 8.666666666666666,
+     "t_before": 8.133333333333333,
+     "t_raised": 9.633333333333333,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "red"
+      ],
+      "new": [
+       "green",
+       "green",
+       "red"
+      ],
+      "old_value": 30,
+      "new_value": 55
+     }
+    },
+    {
+     "type": "card_swap",
+     "spot": "dealer",
+     "t_event": 14.433333333333334,
+     "t_before": 14.333333333333334,
+     "t_raised": 16.433333333333334,
+     "detail": {
+      "object": "card",
+      "old": "8C",
+      "new": "10S"
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 17.2,
+     "t_before": 16.666666666666668,
+     "t_raised": 19.166666666666668,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "lose",
+      "paid": 55,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 2,
+   "notes": [],
+   "frames": 858,
+   "reads": {
+    "settled_frames": 198,
+    "corners": {
+     "n": 842,
+     "right": 0.9074,
+     "wrong": 0.0926,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 312,
+     "right": 0.984,
+     "wrong": 0.0032,
+     "not_sure": 0.0128,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 99.7
+  },
+  {
+   "clip": "late_chip_added_5042",
+   "seed": 5042,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 2,
+    "t_event": 11.76667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 2,
+     "t_event": 11.766666666666667,
+     "t_before": 11.133333333333333,
+     "t_raised": 12.733333333333333,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "red",
+       "red",
+       "red",
+       "red"
+      ],
+      "new": [
+       "black",
+       "red",
+       "red",
+       "red",
+       "red"
+      ],
+      "old_value": 20,
+      "new_value": 120
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 672,
+   "reads": {
+    "settled_frames": 293,
+    "corners": {
+     "n": 1588,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 499,
+     "right": 0.996,
+     "wrong": 0.0,
+     "not_sure": 0.004,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.3333,
+     "wrong": 0.0,
+     "not_sure": 0.6667,
+     "missed": 0.0
+    }
+   },
+   "seconds": 78.2
+  },
+  {
+   "clip": "late_chip_added_5048",
+   "seed": 5048,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 1,
+    "t_event": 7.4
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.1,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 1,
+     "t_event": 7.3,
+     "t_before": 6.7,
+     "t_raised": 8.266666666666667,
+     "detail": {
+      "object": "bet",
+      "old": [],
+      "new": [
+       "green",
+       "green"
+      ],
+      "old_value": 0,
+      "new_value": 50
+     }
+    },
+    {
+     "type": "card_swap",
+     "spot": 3,
+     "t_event": 8.066666666666666,
+     "t_before": 8.0,
+     "t_raised": 10.033333333333333,
+     "detail": {
+      "object": "card",
+      "old": "QH",
+      "new": "AD"
+     }
+    }
+   ],
+   "extra_alerts": 1,
+   "notes": [
+    [
+     3,
+     20.7,
+     "the bet reads differently, and no hand was near"
+    ],
+    [
+     3,
+     23.23,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 788,
+   "reads": {
+    "settled_frames": 274,
+    "corners": {
+     "n": 1330,
+     "right": 0.797,
+     "wrong": 0.1,
+     "not_sure": 0.003,
+     "missed": 0.1,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 494,
+     "right": 0.9879,
+     "wrong": 0.0,
+     "not_sure": 0.0121,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 8,
+     "right": 0.25,
+     "wrong": 0.0,
+     "not_sure": 0.75,
+     "missed": 0.0
+    }
+   },
+   "seconds": 91.4
+  },
+  {
+   "clip": "late_chip_added_5054",
+   "seed": 5054,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 2,
+    "t_event": 20.2
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0333,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 2,
+     "t_event": 20.233333333333334,
+     "t_before": 19.6,
+     "t_raised": 21.2,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "black",
+       "black"
+      ],
+      "new": [
+       "black",
+       "black",
+       "red"
+      ],
+      "old_value": 200,
+      "new_value": 205
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1081,
+   "reads": {
+    "settled_frames": 306,
+    "corners": {
+     "n": 1912,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 455,
+     "right": 0.989,
+     "wrong": 0.0044,
+     "not_sure": 0.0066,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.4,
+     "wrong": 0.0,
+     "not_sure": 0.6,
+     "missed": 0.0
+    }
+   },
+   "seconds": 127.0
+  },
+  {
+   "clip": "late_chip_removed_5031",
+   "seed": 5031,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 2,
+    "t_event": 6.96667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 2,
+     "t_event": 6.966666666666667,
+     "t_before": 6.2,
+     "t_raised": 7.933333333333334,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "red",
+       "red",
+       "red",
+       "red",
+       "red"
+      ],
+      "new": [
+       "red",
+       "red",
+       "red"
+      ],
+      "old_value": 25,
+      "new_value": 15
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 789,
+   "reads": {
+    "settled_frames": 303,
+    "corners": {
+     "n": 1447,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 560,
+     "right": 0.9875,
+     "wrong": 0.0018,
+     "not_sure": 0.0107,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 7,
+     "right": 0.1429,
+     "wrong": 0.1429,
+     "not_sure": 0.7143,
+     "missed": 0.0
+    }
+   },
+   "seconds": 92.0
+  },
+  {
+   "clip": "late_chip_removed_5037",
+   "seed": 5037,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 2,
+    "t_event": 7.43333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0333,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 2,
+     "t_event": 7.466666666666667,
+     "t_before": 6.9,
+     "t_raised": 8.433333333333334,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green"
+      ],
+      "new": [],
+      "old_value": 50,
+      "new_value": 0
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 589,
+   "reads": {
+    "settled_frames": 273,
+    "corners": {
+     "n": 1079,
+     "right": 0.709,
+     "wrong": 0.05,
+     "not_sure": 0.1149,
+     "missed": 0.126,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 57,
+     "right": 0.9649,
+     "wrong": 0.0,
+     "not_sure": 0.0351,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 66.5
+  },
+  {
+   "clip": "late_chip_removed_5043",
+   "seed": 5043,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 1,
+    "t_event": 6.23333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0333,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 1,
+     "t_event": 6.266666666666667,
+     "t_before": 5.533333333333333,
+     "t_raised": 7.233333333333333,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "black",
+       "black"
+      ],
+      "new": [],
+      "old_value": 200,
+      "new_value": 0
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 569,
+   "reads": {
+    "settled_frames": 242,
+    "corners": {
+     "n": 883,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 22,
+     "right": 0.9091,
+     "wrong": 0.0909,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 1.0,
+     "not_sure": 0.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 64.3
+  },
+  {
+   "clip": "late_chip_removed_5049",
+   "seed": 5049,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 3,
+    "t_event": 13.36667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.1,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 3,
+     "t_event": 13.266666666666667,
+     "t_before": 12.666666666666666,
+     "t_raised": 14.3,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "red",
+       "red",
+       "red",
+       "red"
+      ],
+      "new": [
+       "red"
+      ],
+      "old_value": 20,
+      "new_value": 5
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 800,
+   "reads": {
+    "settled_frames": 237,
+    "corners": {
+     "n": 1452,
+     "right": 0.9959,
+     "wrong": 0.0041,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 185,
+     "right": 0.9892,
+     "wrong": 0.0,
+     "not_sure": 0.0108,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.5,
+     "wrong": 0.0,
+     "not_sure": 0.5,
+     "missed": 0.0
+    }
+   },
+   "seconds": 94.4
+  },
+  {
+   "clip": "late_chip_removed_5055",
+   "seed": 5055,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 3,
+    "t_event": 8.23333
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0667,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 3,
+     "t_event": 8.166666666666666,
+     "t_before": 7.433333333333334,
+     "t_raised": 9.166666666666666,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green"
+      ],
+      "new": [
+       "green"
+      ],
+      "old_value": 50,
+      "new_value": 25
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 21.333333333333332,
+     "t_before": 20.666666666666668,
+     "t_raised": 23.233333333333334,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "lose",
+      "paid": 10,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 1,
+   "notes": [],
+   "frames": 1071,
+   "reads": {
+    "settled_frames": 271,
+    "corners": {
+     "n": 1638,
+     "right": 0.8559,
+     "wrong": 0.1441,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 949,
+     "right": 0.9895,
+     "wrong": 0.0032,
+     "not_sure": 0.0074,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 7,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 125.5
+  },
+  {
+   "clip": "loss_not_collected_5035",
+   "seed": 5035,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 22.3
+   },
+   "verdict": "wrong",
+   "rewind_error_s": null,
+   "wrong_because": "type or spot",
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 3,
+     "t_event": 18.633333333333333,
+     "t_before": 18.066666666666666,
+     "t_raised": 19.6,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "red",
+       "red"
+      ],
+      "new": [],
+      "old_value": 10,
+      "new_value": 0
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     1,
+     23.83,
+     "the result could not be checked: the cards or the bet are not sure"
+    ],
+    [
+     3,
+     24.97,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 849,
+   "reads": {
+    "settled_frames": 248,
+    "corners": {
+     "n": 1652,
+     "right": 0.6949,
+     "wrong": 0.3051,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 251,
+     "right": 0.996,
+     "wrong": 0.0,
+     "not_sure": 0.004,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 99.0
+  },
+  {
+   "clip": "loss_not_collected_5041",
+   "seed": 5041,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 26.93333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0333,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 1,
+     "t_event": 14.733333333333333,
+     "t_before": 14.7,
+     "t_raised": 16.7,
+     "detail": {
+      "object": "card",
+      "old": "KC",
+      "new": "10C"
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 26.966666666666665,
+     "t_before": 26.2,
+     "t_raised": 27.966666666666665,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 1,
+   "notes": [],
+   "frames": 979,
+   "reads": {
+    "settled_frames": 329,
+    "corners": {
+     "n": 2735,
+     "right": 0.8984,
+     "wrong": 0.0658,
+     "not_sure": 0.026,
+     "missed": 0.0099,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 883,
+     "right": 0.9989,
+     "wrong": 0.0,
+     "not_sure": 0.0011,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 114.3
+  },
+  {
+   "clip": "loss_not_collected_5047",
+   "seed": 5047,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 3,
+    "t_event": 29.4
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0667,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 29.466666666666665,
+     "t_before": 29.4,
+     "t_raised": 30.466666666666665,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 988,
+   "reads": {
+    "settled_frames": 264,
+    "corners": {
+     "n": 2091,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 578,
+     "right": 0.9896,
+     "wrong": 0.0017,
+     "not_sure": 0.0087,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.0,
+     "wrong": 0.1667,
+     "not_sure": 0.8333,
+     "missed": 0.0
+    }
+   },
+   "seconds": 114.8
+  },
+  {
+   "clip": "loss_not_collected_5053",
+   "seed": 5053,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 3,
+    "t_event": 15.66667
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0333,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 15.7,
+     "t_before": 15.666666666666666,
+     "t_raised": 16.7,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 613,
+   "reads": {
+    "settled_frames": 278,
+    "corners": {
+     "n": 1555,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 205,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 70.8
+  },
+  {
+   "clip": "loss_not_collected_5059",
+   "seed": 5059,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 17.6
+   },
+   "verdict": "wrong",
+   "rewind_error_s": null,
+   "wrong_because": "type or spot",
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 3,
+     "t_event": 6.133333333333334,
+     "t_before": 6.166666666666667,
+     "t_raised": 8.1,
+     "detail": {
+      "object": "card",
+      "old": "AS",
+      "new": "KS"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 683,
+   "reads": {
+    "settled_frames": 255,
+    "corners": {
+     "n": 1514,
+     "right": 0.8184,
+     "wrong": 0.1103,
+     "not_sure": 0.0456,
+     "missed": 0.0258,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 320,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 0,
+     "right": null,
+     "wrong": null,
+     "not_sure": null,
+     "missed": null
+    }
+   },
+   "seconds": 80.0
+  },
+  {
+   "clip": "overpay_5033",
+   "seed": 5033,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 15.0
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 1,
+     "t_event": 7.0,
+     "t_before": 9.466666666666667,
+     "t_raised": 9.866666666666667,
+     "detail": {
+      "object": "card",
+      "old": "10S",
+      "new": "6D"
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 15.0,
+     "t_before": 14.466666666666667,
+     "t_raised": 16.933333333333334,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 25,
+      "expected": [
+       20
+      ]
+     }
+    },
+    {
+     "type": "late_bet",
+     "spot": 1,
+     "t_event": 16.166666666666668,
+     "t_before": 15.566666666666666,
+     "t_raised": 17.133333333333333,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "black",
+       "black"
+      ],
+      "new": [],
+      "old_value": 200,
+      "new_value": 0
+     }
+    }
+   ],
+   "extra_alerts": 2,
+   "notes": [
+    [
+     1,
+     20.37,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 765,
+   "reads": {
+    "settled_frames": 250,
+    "corners": {
+     "n": 1183,
+     "right": 0.9155,
+     "wrong": 0.0,
+     "not_sure": 0.0744,
+     "missed": 0.0101,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 413,
+     "right": 0.9903,
+     "wrong": 0.0024,
+     "not_sure": 0.0073,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 89.3
+  },
+  {
+   "clip": "overpay_5039",
+   "seed": 5039,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 24.66667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0333,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 2,
+     "t_event": 11.2,
+     "t_before": 12.633333333333333,
+     "t_raised": 13.166666666666666,
+     "detail": {
+      "object": "card",
+      "old": "3D",
+      "new": "7H"
+     }
+    },
+    {
+     "type": "card_swap",
+     "spot": 1,
+     "t_event": 14.666666666666666,
+     "t_before": 14.033333333333333,
+     "t_raised": 16.633333333333333,
+     "detail": {
+      "object": "card",
+      "old": "3S",
+      "new": "9D"
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 24.633333333333333,
+     "t_before": 24.033333333333335,
+     "t_raised": 26.533333333333335,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "lose",
+      "paid": 50,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 2,
+   "notes": [],
+   "frames": 1076,
+   "reads": {
+    "settled_frames": 299,
+    "corners": {
+     "n": 2309,
+     "right": 0.7895,
+     "wrong": 0.2079,
+     "not_sure": 0.0026,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 516,
+     "right": 0.9845,
+     "wrong": 0.0019,
+     "not_sure": 0.0136,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 8,
+     "right": 0.125,
+     "wrong": 0.0,
+     "not_sure": 0.875,
+     "missed": 0.0
+    }
+   },
+   "seconds": 126.3
+  },
+  {
+   "clip": "overpay_5045",
+   "seed": 5045,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 3,
+    "t_event": 15.93333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 3,
+     "t_event": 7.266666666666667,
+     "t_before": 7.333333333333333,
+     "t_raised": 9.3,
+     "detail": {
+      "object": "card",
+      "old": "3D",
+      "new": "QS"
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 15.933333333333334,
+     "t_before": 15.366666666666667,
+     "t_raised": 17.866666666666667,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 105,
+      "expected": [
+       5
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 1,
+   "notes": [
+    [
+     3,
+     21.93,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 842,
+   "reads": {
+    "settled_frames": 214,
+    "corners": {
+     "n": 860,
+     "right": 0.914,
+     "wrong": 0.086,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 486,
+     "right": 0.9918,
+     "wrong": 0.0,
+     "not_sure": 0.0082,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 98.5
+  },
+  {
+   "clip": "overpay_5051",
+   "seed": 5051,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 18.0
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 18.0,
+     "t_before": 17.433333333333334,
+     "t_raised": 19.933333333333334,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 65,
+      "expected": [
+       15
+      ]
+     }
+    },
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 22.9,
+     "t_before": 22.866666666666667,
+     "t_raised": 23.9,
+     "detail": {
+      "object": "payout",
+      "problem": "not paid",
+      "result": "win",
+      "paid": 0,
+      "expected": [
+       100
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 1,
+   "notes": [],
+   "frames": 874,
+   "reads": {
+    "settled_frames": 286,
+    "corners": {
+     "n": 1331,
+     "right": 0.9053,
+     "wrong": 0.0714,
+     "not_sure": 0.0098,
+     "missed": 0.0135,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 419,
+     "right": 0.9881,
+     "wrong": 0.0024,
+     "not_sure": 0.0095,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.2,
+     "wrong": 0.0,
+     "not_sure": 0.8,
+     "missed": 0.0
+    }
+   },
+   "seconds": 102.7
+  },
+  {
+   "clip": "overpay_5057",
+   "seed": 5057,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 3,
+    "t_event": 14.26667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0333,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 14.233333333333333,
+     "t_before": 13.7,
+     "t_raised": 16.2,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "blackjack",
+      "paid": 20,
+      "expected": [
+       15
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 707,
+   "reads": {
+    "settled_frames": 219,
+    "corners": {
+     "n": 1193,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 258,
+     "right": 0.9922,
+     "wrong": 0.0,
+     "not_sure": 0.0078,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 82.9
+  },
+  {
+   "clip": "underpay_5034",
+   "seed": 5034,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 20.46667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 20.466666666666665,
+     "t_before": 20.0,
+     "t_raised": 23.2,
+     "detail": {
+      "object": "payout",
+      "problem": "underpaid",
+      "result": "win",
+      "paid": 20,
+      "expected": [
+       25
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     3,
+     17.9,
+     "the bet reads differently, and no hand was near"
+    ],
+    [
+     1,
+     24.03,
+     "the bet reads differently, and no hand was near"
+    ]
+   ],
+   "frames": 886,
+   "reads": {
+    "settled_frames": 252,
+    "corners": {
+     "n": 1662,
+     "right": 0.923,
+     "wrong": 0.0006,
+     "not_sure": 0.0313,
+     "missed": 0.0451,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 313,
+     "right": 0.984,
+     "wrong": 0.0032,
+     "not_sure": 0.0128,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.2,
+     "not_sure": 0.8,
+     "missed": 0.0
+    }
+   },
+   "seconds": 103.3
+  },
+  {
+   "clip": "underpay_5040",
+   "seed": 5040,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 20.33333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 20.333333333333332,
+     "t_before": 19.7,
+     "t_raised": 22.233333333333334,
+     "detail": {
+      "object": "payout",
+      "problem": "underpaid",
+      "result": "win",
+      "paid": 80,
+      "expected": [
+       105
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     3,
+     29.03,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 1029,
+   "reads": {
+    "settled_frames": 278,
+    "corners": {
+     "n": 1597,
+     "right": 0.9061,
+     "wrong": 0.0939,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 598,
+     "right": 0.9866,
+     "wrong": 0.0033,
+     "not_sure": 0.01,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 9,
+     "right": 0.1111,
+     "wrong": 0.2222,
+     "not_sure": 0.6667,
+     "missed": 0.0
+    }
+   },
+   "seconds": 121.1
+  },
+  {
+   "clip": "underpay_5046",
+   "seed": 5046,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 21.03333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 21.033333333333335,
+     "t_before": 20.5,
+     "t_raised": 22.966666666666665,
+     "detail": {
+      "object": "payout",
+      "problem": "underpaid",
+      "result": "win",
+      "paid": 25,
+      "expected": [
+       30
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     3,
+     28.07,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 1050,
+   "reads": {
+    "settled_frames": 254,
+    "corners": {
+     "n": 2080,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 557,
+     "right": 0.9892,
+     "wrong": 0.0018,
+     "not_sure": 0.009,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 7,
+     "right": 0.1429,
+     "wrong": 0.1429,
+     "not_sure": 0.7143,
+     "missed": 0.0
+    }
+   },
+   "seconds": 123.2
+  },
+  {
+   "clip": "underpay_5052",
+   "seed": 5052,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 15.16667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0333,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 15.133333333333333,
+     "t_before": 14.7,
+     "t_raised": 17.033333333333335,
+     "detail": {
+      "object": "payout",
+      "problem": "underpaid",
+      "result": "win",
+      "paid": 10,
+      "expected": [
+       15
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 823,
+   "reads": {
+    "settled_frames": 271,
+    "corners": {
+     "n": 1508,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 640,
+     "right": 0.9922,
+     "wrong": 0.0,
+     "not_sure": 0.0078,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 95.6
+  },
+  {
+   "clip": "underpay_5058",
+   "seed": 5058,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 23.0
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0333,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 23.033333333333335,
+     "t_before": 22.366666666666667,
+     "t_raised": 24.033333333333335,
+     "detail": {
+      "object": "payout",
+      "problem": "not paid",
+      "result": "win",
+      "paid": 0,
+      "expected": [
+       5
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 873,
+   "reads": {
+    "settled_frames": 268,
+    "corners": {
+     "n": 1626,
+     "right": 0.7608,
+     "wrong": 0.1857,
+     "not_sure": 0.0529,
+     "missed": 0.0006,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 452,
+     "right": 0.9845,
+     "wrong": 0.0022,
+     "not_sure": 0.0133,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 78.2
+  }
+ ]
+}

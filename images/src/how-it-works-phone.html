@@ -1,0 +1,137 @@
+<!doctype html>
+<!-- From the brand's phone diagram template. Render: scripts/diagram.sh -->
+<html lang="en"><head><meta charset="utf-8"><title>How it works (phone)</title>
+<style>
+  @font-face { font-family: "Montserrat"; src: url("../../web/fonts/Montserrat-SemiBold.ttf"); font-weight: 600; }
+  @font-face { font-family: "Montserrat"; src: url("../../web/fonts/Montserrat-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "Montserrat"; src: url("../../web/fonts/Montserrat-ExtraBold.ttf"); font-weight: 800; }
+  :root {
+    --bg: #0D1715; --text: #F2F4EE; --text-2: #ACBEB9; --line: #314A45; --haze: #6F908A;
+    --card: #1D332E; --zone: rgba(13, 23, 21, .42); --accent: #EC8A46;
+    --alert: #F0343A; --alert-fill: #B21820; --warn: #FACA34; --ok: #4ED68C; --info: #1E9EFF;
+    --warn-tint: rgba(250, 202, 52, .14); --ok-tint: rgba(78, 214, 140, .12); --info-tint: rgba(30, 158, 255, .12);
+    --ground: url(assets/ground-low-1080x1350.png);
+    --font: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  }
+  html, body { margin: 0; background: var(--bg); }
+  .frame { position: relative; width: 1080px; height: 1350px; background: var(--bg) var(--ground) 0 0 / 1080px 1350px no-repeat;
+           overflow: hidden; color: var(--text); font-family: var(--font); font-weight: 600; font-kerning: normal; }
+  h1 { position: absolute; left: 61px; top: 56px; margin: 0; font-weight: 800; font-size: 74px; letter-spacing: -.012em; line-height: 1.1; }
+  .lede { position: absolute; left: 64px; top: 150px; margin: 0; font-size: 30px; color: var(--text-2); }
+  .key { color: var(--accent); }
+
+  .zone { position: absolute; box-sizing: border-box; border: 2px solid var(--line); background: var(--zone); }
+  .zone > h2 { position: absolute; left: 18px; top: 14px; margin: 0; font-weight: 700; font-size: 34px; line-height: 1.15; white-space: nowrap; }
+  .zone > p { position: absolute; left: 18px; top: 58px; margin: 0; font-size: 25px; color: var(--text-2); white-space: nowrap; }
+
+  .card { position: absolute; box-sizing: border-box; height: 80px; background: var(--card); border: 2px solid var(--line); }
+  .card .name { position: absolute; left: 16px; top: 4px; font-weight: 700; font-size: 38px; line-height: 1.15; white-space: nowrap; }
+  .card .what { position: absolute; left: 16px; top: 47px; font-size: 25px; line-height: 1.1; color: var(--text-2); white-space: nowrap; }
+  .card .chip { position: absolute; right: 12px; top: 14px; padding: 6px 9px 5px; background: var(--line); font-size: 19px; line-height: 1;
+                letter-spacing: .1em; text-transform: uppercase; color: var(--text); }
+  .card.mine { border-color: var(--accent); }
+  .card.mine .name { color: var(--accent); top: 12px; }
+  .card.mine .what { top: 56px; }
+  .card .tag { position: absolute; left: 12px; top: -14px; padding: 0 6px; background: var(--card); font-size: 19px; line-height: 26px;
+               letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .card .rule { position: absolute; left: 16px; top: 88px; font-weight: 700; font-size: 27px; line-height: 1.15; white-space: nowrap; }
+  .rule .warn { color: var(--warn); } .rule .alert { color: var(--alert); } .rule .ok { color: var(--ok); } .rule .to { color: var(--text-2); padding: 0 8px; }
+
+  .card.alert { background: var(--alert-fill); border-color: var(--alert); }
+  .card.alert .what { color: var(--text); }
+  .card.warn { background: linear-gradient(var(--warn-tint), var(--warn-tint)), var(--card); border-color: var(--warn); }
+  .card.ok { background: linear-gradient(var(--ok-tint), var(--ok-tint)), var(--card); border-color: var(--ok); }
+  .card.info { background: linear-gradient(var(--info-tint), var(--info-tint)), var(--card); border-color: var(--info); }
+  .word.warn { color: var(--warn); } .word.ok { color: var(--ok); } .word.info { color: var(--info); } .word.alert { color: var(--alert); }
+
+  .photo { position: absolute; box-sizing: border-box; object-fit: cover; outline: 1px solid var(--line); outline-offset: -1px; }
+  .photo.alert { outline: 4px solid var(--alert); outline-offset: -4px; }
+  .photo.warn { outline: 4px solid var(--warn); outline-offset: -4px; }
+  .photo.ok { outline: 4px solid var(--ok); outline-offset: -4px; }
+
+  .desk { height: 128px; }
+  .desk img { position: absolute; left: 6px; top: 6px; width: 140px; height: 112px; object-fit: cover; }
+  .desk .t { position: absolute; left: 162px; top: 4px; font-weight: 800; font-size: 46px; line-height: 1.1;
+             font-feature-settings: "pnum" 1, "lnum" 1, "tnum" 0; }
+  .desk .name { left: 162px; top: 56px; font-size: 27px; }
+  .desk .what { left: 162px; top: 92px; font-size: 22px; }
+  svg.wires { position: absolute; inset: 0; width: 1080px; height: 1350px; pointer-events: none; overflow: visible; }
+  .st { position: absolute; color: rgba(255,255,255,.6); font-weight: 600; line-height: 1; text-shadow: 0 0 4px rgba(0,0,0,.7); }
+  .card.mine .name { top: 4px; } .card.mine .what { top: 47px; }
+</style>
+</head>
+<body><div class="frame">
+  <h1>Every chip must <span class="key">add up</span></h1>
+  <p class="lede">From a frame to an alert on the IQ-9075</p>
+  <div class="zone" style="left:64px; top:222px; width:952px; height:258px"></div>
+  <img class="photo" id="top" src="assets/top.jpg" alt="" style="left:82px; top:240px; width:470px; height:187px; object-position:50% 58%">
+  <img class="photo" id="side" src="assets/side.jpg" alt="" style="left:600px; top:240px; width:398px; height:187px">
+  <div style="position:absolute; left:82px; top:437px; font-size:27px; color:var(--text-2)">Top camera: cards</div>
+  <div style="position:absolute; left:640px; top:437px; font-size:27px; color:var(--text-2)">Side camera: chips</div>
+  <div class="zone" style="left:64px; top:504px; width:536px; height:746px"><h2>On the board</h2><p>Qualcomm IMSDK, then Python</p></div>
+  <div class="card" id="decode" style="left:82px; top:606px; width:500px"><div class="name">Decode</div><div class="what">H.264 to frames</div><span class="chip">Codec</span></div>
+  <div class="card" id="detect" style="left:82px; top:712px; width:500px"><div class="name">Detect</div><div class="what">card corners and chips</div><span class="chip">NPU</span></div>
+  <div class="card mine" id="stacks" style="left:82px; top:818px; width:500px"><span class="tag">The app</span><div class="name">Count</div><div class="what">each stack, side view</div><span class="chip">CPU</span></div>
+  <div class="card mine" id="hands" style="left:82px; top:924px; width:500px"><div class="name">Hands</div><div class="what">what is covered</div><span class="chip">CPU</span></div>
+  <div class="card mine" id="ledger" style="left:82px; top:1030px; width:500px"><div class="name">Ledger</div><div class="what">does it all add up?</div><span class="chip">CPU</span></div>
+  <div class="card mine" id="rewind" style="left:82px; top:1136px; width:500px"><div class="name">Rewind</div><div class="what">the frame it changed</div><span class="chip">CPU</span></div>
+  <div class="zone" style="left:640px; top:504px; width:376px; height:270px"><h2>Drawn table</h2></div>
+  <img class="photo" id="drawn" src="assets/drawn.jpg" alt="" style="left:656px; top:566px; width:344px; height:192px">
+  <div class="zone" style="left:640px; top:800px; width:376px; height:180px"><h2>Alert</h2></div>
+  <div class="card alert" id="alert" style="left:656px; top:862px; width:344px; height:102px"><div class="name" style="top:8px">Late bet</div><div class="what" style="top:58px">+1 red chip, spot 2</div></div>
+  <div class="zone" style="left:640px; top:1006px; width:376px; height:244px"><h2>The moment</h2></div>
+  <img class="photo alert" id="moment" src="assets/after.jpg" alt="" style="left:656px; top:1060px; width:344px; height:182px">
+  <div class="st" style="left:64px; top:1290px; font-size:16px">Pictures: AI-generated clip, the app's own output</div>
+  <svg class="wires" viewBox="0 0 1080 1350"></svg>
+</div>
+<script>
+// Arrows from the elements' own boxes: see diagram.html for wire()'s options.
+const svg = document.querySelector("svg.wires"), NS = "http://www.w3.org/2000/svg";
+const COL = { flow: "#1E9EFF", alert: "#F0343A", key: "#EC8A46", quiet: "#6F908A" };
+const frame = document.querySelector(".frame").getBoundingClientRect();
+function pt(spec) {
+  const [id, side, off] = spec.split(":"), b = document.getElementById(id).getBoundingClientRect();
+  const [dx, dy] = off ? off.split(",").map(Number) : [0, 0];
+  const x = { l: b.left, r: b.right, t: (b.left + b.right) / 2, b: (b.left + b.right) / 2 }[side] - frame.left;
+  const y = { t: b.top, b: b.bottom, l: (b.top + b.bottom) / 2, r: (b.top + b.bottom) / 2 }[side] - frame.top;
+  return [x + dx, y + dy, side];
+}
+function wire(from, to, kind = "flow", o = {}) {
+  const w = 4, c = COL[kind], gap = 3, head = 15;
+  let pts = o.pts;
+  if (!pts) {
+    const [x1, y1, s1] = pt(from), [x2, y2, s2] = pt(to);
+    if ((s1 === "r" || s1 === "l") && (s2 === "r" || s2 === "l")) {
+      const v = o.via ?? (x1 + x2) / 2;
+      pts = y1 === y2 ? [[x1, y1], [x2, y2]] : [[x1, y1], [v, y1], [v, y2], [x2, y2]];
+    } else if ((s1 === "t" || s1 === "b") && (s2 === "t" || s2 === "b")) {
+      const v = o.via ?? (y1 + y2) / 2;
+      pts = x1 === x2 ? [[x1, y1], [x2, y2]] : [[x1, y1], [x1, v], [x2, v], [x2, y2]];
+    } else if (s1 === "r" || s1 === "l") pts = [[x1, y1], [x2, y1], [x2, y2]];
+    else pts = [[x1, y1], [x1, y2], [x2, y2]];
+  }
+  const n = pts.length, [ax, ay] = pts[n - 2], [bx, by] = pts[n - 1];
+  const len = Math.hypot(bx - ax, by - ay) || 1, ux = (bx - ax) / len, uy = (by - ay) / len;
+  const tip = [bx - ux * gap, by - uy * gap], base = [tip[0] - ux * head, tip[1] - uy * head];
+  const line = pts.slice(0, n - 1).concat([o.head === false ? [bx, by] : base]);
+  const p = document.createElementNS(NS, "path");
+  p.setAttribute("d", "M" + line.map((q) => q.join(" ")).join(" L"));
+  p.setAttribute("fill", "none"); p.setAttribute("stroke", c); p.setAttribute("stroke-width", w);
+  svg.appendChild(p);
+  if (o.head !== false) {
+    const h = document.createElementNS(NS, "path"), px = -uy * head * .55, py = ux * head * .55;
+    h.setAttribute("d", `M${tip[0]} ${tip[1]} L${base[0] + px} ${base[1] + py} L${base[0] - px} ${base[1] - py} Z`);
+    h.setAttribute("fill", c);
+    svg.appendChild(h);
+  }
+}
+const down = (a, b, x, kind = "flow") => wire(null, null, kind, { pts: [[x, pt(a + ":b")[1]], [x, pt(b + ":t")[1]]] });
+wire(null, null, "flow", { pts: [[528, 427], [528, 606]] });
+wire(null, null, "flow", { pts: [[616, 427], [616, 858], [582, 858]] });
+const steps = ["decode", "detect", "stacks", "hands", "ledger", "rewind"];
+for (let i = 0; i + 1 < steps.length; i++) down(steps[i], steps[i + 1], 400);
+wire("ledger:r:0,-22", "drawn:l", "flow", { via: 606 });
+wire("ledger:r:0,8", "alert:l", "alert", { via: 624 });
+wire("rewind:r", "moment:l", "alert", { via: 620 });
+</script>
+</body></html>

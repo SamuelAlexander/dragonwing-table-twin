@@ -1,0 +1,92 @@
+{
+ "published_deck": {
+  "hearts": {
+   "corners": 944,
+   "right_percent": 99.0,
+   "missed_percent": 0.4
+  },
+  "spades": {
+   "corners": 838,
+   "right_percent": 96.2,
+   "missed_percent": 1.8
+  },
+  "clubs": {
+   "corners": 847,
+   "right_percent": 89.8,
+   "missed_percent": 6.3
+  },
+  "diamonds": {
+   "corners": 864,
+   "right_percent": 0.1,
+   "missed_percent": 63.0
+  }
+ },
+ "same_tables_other_ink": {
+  "usual": {
+   "hearts": {
+    "corners": 293,
+    "right_percent": 99.3,
+    "missed_percent": 0.0
+   },
+   "spades": {
+    "corners": 251,
+    "right_percent": 99.6,
+    "missed_percent": 0.0
+   },
+   "clubs": {
+    "corners": 242,
+    "right_percent": 100.0,
+    "missed_percent": 0.0
+   },
+   "diamonds": {
+    "corners": 252,
+    "right_percent": 99.6,
+    "missed_percent": 0.0
+   }
+  },
+  "blue_diamonds": {
+   "hearts": {
+    "corners": 293,
+    "right_percent": 99.3,
+    "missed_percent": 0.0
+   },
+   "spades": {
+    "corners": 251,
+    "right_percent": 99.6,
+    "missed_percent": 0.0
+   },
+   "clubs": {
+    "corners": 242,
+    "right_percent": 100.0,
+    "missed_percent": 0.0
+   },
+   "diamonds": {
+    "corners": 252,
+    "right_percent": 0.0,
+    "missed_percent": 0.0
+   }
+  },
+  "green_clubs": {
+   "hearts": {
+    "corners": 293,
+    "right_percent": 99.3,
+    "missed_percent": 0.0
+   },
+   "spades": {
+    "corners": 251,
+    "right_percent": 99.6,
+    "missed_percent": 0.0
+   },
+   "clubs": {
+    "corners": 242,
+    "right_percent": 97.5,
+    "missed_percent": 0.8
+   },
+   "diamonds": {
+    "corners": 252,
+    "right_percent": 99.6,
+    "missed_percent": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,50 @@
+id	claim	kind	source	match	how
+# measured rows cite a file a program wrote
+caught	28 of 30	derived	-	-	all_60 in results/gates2/rounds_by_deck.json: caught 28, cheats 30
+settle	0.4 s	config	scripts/table/ledger.py	settle_s: float = 0.4	the ledger's own setting
+deg10	10 degrees	measured	results/gates/gate3_stacks_generated.json	st_test_elev10	stack_net.py test, generated stacks
+deg30	30 degrees	measured	results/gates/gate3_stacks_generated.json	st_test_elev30	same
+deg40	40 degrees	measured	results/gates/gate3_stacks_generated.json	st_test_elev40	same
+deg60	60 degrees	measured	results/gates/gate3_stacks_generated.json	st_test_elev60	same
+box50	50 boxes	measured	results/gates2/box_limit.json	50 = qtimlpostprocess	its maximum
+box110	50 of 110	derived	-	-	full_table/four/50 in results/gates2/box_limit.json: 2,500 of 5,500 boxes on 50 frames, 110 a frame
+box5	5 boxes	measured	results/gates2/box_limit.json	5 boxes a frame came back	results=150 on qtimlpostprocess
+fpsA	24.2 frames	measured	results/board/speed_trained.json	"mean_fps": 24.2	check_source.py speed, pinned, mean of 3
+fpsR	25.3 frames	measured	results/board/speed_trained.json	"mean_fps": 25.3	same
+waitA	5.3 ms	measured	results/board/speed_trained.json	"wait for the source": 5.3	same
+waitR	5.0 ms	measured	results/board/speed_trained.json	"wait for the source": 5.0	same; counting stacks on the AI-generated clip is 5.0 too
+handA	12.9 ms	measured	results/board/speed_trained.json	"in it: hands": 12.9	same
+handR	14.1 ms	measured	results/board/speed_trained.json	"in it: hands": 14.1	same; JPEG on the rendered clip is 14.1 too
+stackR	4.5 ms	measured	results/board/speed_trained.json	"in it: read_stacks": 4.5	same
+ledA	0.9 ms	measured	results/board/speed_trained.json	"engine: ledger": 0.9	same
+ledR	0.8 ms	measured	results/board/speed_trained.json	"engine: ledger": 0.8	same
+jpgA	15.7 ms	measured	results/board/speed_trained.json	"engine: jpeg": 15.7	same
+det	56 frames	measured	results/board/speed_trained.json	"mean": 56.0	decode_video.py on samples/swapped-card, 3 runs, pinned
+train1	75 minutes	measured	results/gates/detector_train.csv	12,6000,1.316,0.00030,75.0	train_detector.py on a T4
+board	99.9%	measured	results/gates2/gate2_second_detector.json	"matched_same_class": 0.9992	compare_board.py
+board0	96.3%	measured	results/gates/gate2_run1_all8bit.json	"matched_same_class": 0.9633	compare_board.py
+whole1	99.6 %	measured	results/gates2/blank_middle.json	"whole_cards": 0.996	eval on 24 generated tables
+blank1	69.9 %	measured	results/gates2/blank_middle.json	"blank_middle": 0.699	same
+whole2	100 %	measured	results/gates2/blank_middle.json	"right": 1.0	same
+blank2	99.8 %	measured	results/gates2/blank_middle.json	"right": 0.9978	same
+other	5 of 7	derived	-	-	other_suit_colors_12 in results/gates2/rounds_by_deck.json: caught 5, cheats 7
+rewind	26 of the 28	derived	-	-	all_60 in results/gates2/rounds_by_deck.json: rewind_within_0.2_s 26, caught 28
+mark02	0.2 s	measured	results/gates2/rounds_hands_found.json	within 0.2 s for at least 90 %	the mark
+hearts	99.0 %	measured	results/gates2/by_suit.json	"right_percent": 99.0	by_suit.py
+spades	96.2 %	measured	results/gates2/by_suit.json	"right_percent": 96.2	by_suit.py
+clubs	89.8 %	measured	results/gates2/by_suit.json	"right_percent": 89.8	by_suit.py
+diam	0.1 %	measured	results/gates2/by_suit.json	"right_percent": 0.1	by_suit.py
+pub	71.7%	measured	results/gates2/final_published_ppm2.13.json	"right": 0.7166	eval_detector.py, 200 tables
+stock	176 of 229	derived	-	-	all in results/gates2/stock_cards.json: right 176, cards 229
+stock2	163 of 164	derived	-	-	two Mixkit clips in stock_cards.json: 78 + 85 right of 78 + 86
+stock3	13 of 65	derived	-	-	two Pexels clips in stock_cards.json: 8 + 5 right of 57 + 8
+photo	97.5%	measured	results/gates2/real_853.json	"found": 0.9748	eval_real_cards.py
+mark95	95%	config	results/MARKS.md	95 %	the mark for real cards
+art	150 MB	estimate	-	-	du -sh art said 144M, 25 Dec 2026
+imsdk	4 GB	estimate	-	-	size of the IMSDK 2.1 image as in the other Dragonwing guides
+cam30	30 frames	config	samples/swapped-card/truth.json	"fps":30	the rendered clip's own rate, that of a usual USB camera
+early	0.6	measured	results/gates2/rounds_by_deck.json	"late_chip_removed_6055": -0.6333	the earlier rewind
+early2	0.7 s	measured	results/gates2/rounds_by_deck.json	"late_chip_added_6048": -0.6667	the other one
+first27	27 of 30	derived	-	-	results/gates/rounds_hands_found.json: 27 verdicts "caught" of 30 cheats
+first16	16 false alerts	derived	-	-	results/gates/rounds_hands_found.json: 16 alerts in 11 of the 30 honest rounds
+photo1	91.9%	measured	results/gates/gate1_real_853.json	"found": 0.9189	eval_real_cards.py, first detector

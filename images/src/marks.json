@@ -1,0 +1,3 @@
+{"seed": 7, "assets": [
+  {"kind": "mark", "src": "media/diagram/how-it-works-raw.png", "out": "images/how-it-works.png"},
+  {"kind": "mark", "src": "media/diagram/how-it-works-phone-raw.png", "out": "images/how-it-works-phone.png"}]}

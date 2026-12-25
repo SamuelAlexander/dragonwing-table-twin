@@ -1,0 +1,127 @@
+{
+ "what": "Most boxes a frame on the IQ-9075, 25 Dec 2026. 50 = qtimlpostprocess, its maximum; 150 = scripts/board/imsdk_source.py read_output",
+ "grade": "smoke: governor schedutil, SoC about 50 C; w8a8 second detector on the NPU",
+ "mark_set_before": "98 % of the float boxes in every group, and no frame at the new limit",
+ "limit_from": "scripts/tablegen/full_table.py: 26 cards x 4 corners + 6 stacks = 110",
+ "clips": {
+  "full_table": "150 generated pictures: 50 each of two (58 boxes), four (110) and spare (136)",
+  "gate2_b": "the clip that showed the fault, as a check only; the Gate 2 score stays 0.9992"
+ },
+ "score": {
+  "full_table/two/50": {
+   "float_boxes": 2900,
+   "matched": 2500,
+   "share": 0.8621,
+   "most_board": 50,
+   "most_float": 58,
+   "three_runs_same": true,
+   "true_objects": 2900,
+   "true_found": 0.8617
+  },
+  "full_table/four/50": {
+   "float_boxes": 5500,
+   "matched": 2500,
+   "share": 0.4545,
+   "most_board": 50,
+   "most_float": 110,
+   "three_runs_same": true,
+   "true_objects": 5500,
+   "true_found": 0.4545
+  },
+  "full_table/spare/50": {
+   "float_boxes": 6800,
+   "matched": 2500,
+   "share": 0.3676,
+   "most_board": 50,
+   "most_float": 136,
+   "three_runs_same": true,
+   "true_objects": 6800,
+   "true_found": 0.3676
+  },
+  "full_table/two/150": {
+   "float_boxes": 2900,
+   "matched": 2897,
+   "share": 0.999,
+   "most_board": 58,
+   "most_float": 58,
+   "three_runs_same": true,
+   "true_objects": 2900,
+   "true_found": 0.9986
+  },
+  "full_table/four/150": {
+   "float_boxes": 5500,
+   "matched": 5499,
+   "share": 0.9998,
+   "most_board": 110,
+   "most_float": 110,
+   "three_runs_same": true,
+   "true_objects": 5500,
+   "true_found": 0.9987
+  },
+  "full_table/spare/150": {
+   "float_boxes": 6800,
+   "matched": 6798,
+   "share": 0.9997,
+   "most_board": 136,
+   "most_float": 136,
+   "three_runs_same": true,
+   "true_objects": 6800,
+   "true_found": 0.9988
+  },
+  "gate2_b/all/50": {
+   "float_boxes": 3609,
+   "matched": 3606,
+   "share": 0.9992,
+   "most_board": 50,
+   "most_float": 53,
+   "three_runs_same": true
+  },
+  "gate2_b/all/150": {
+   "float_boxes": 3609,
+   "matched": 3607,
+   "share": 0.9994,
+   "most_board": 53,
+   "most_float": 53,
+   "three_runs_same": true
+  }
+ },
+ "fps_three_runs_in_turn": {
+  "full_table/50": [
+   55.39,
+   54.88,
+   54.77
+  ],
+  "full_table/150": [
+   53.88,
+   53.25,
+   54.04
+  ],
+  "gate2_b/50": [
+   54.32,
+   55.01,
+   55.06
+  ],
+  "gate2_b/150": [
+   54.71,
+   54.76,
+   54.31
+  ]
+ },
+ "whole_app_fps_two_runs_in_turn": {
+  "50": [
+   25.4,
+   26.2
+  ],
+  "150": [
+   26.4,
+   25.6
+  ],
+  "clip": "late_chip_added_0034, rendered; boxes from the truth while the detector runs"
+ },
+ "first_try": "results=150 on qtimlpostprocess: ignored without an error, 5 boxes a frame came back",
+ "rounds": {
+  "most_boxes_in_a_frame_truth": 22,
+  "frames": 50515,
+  "note": "the 60 rounds are read by the float detector, which has no limit"
+ }
+}

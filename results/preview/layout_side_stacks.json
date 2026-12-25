@@ -1,0 +1,54 @@
+{
+ "video": "synthetic-footage/blockout/table_side/take6/ref.mp4",
+ "checkpoint": "runs/stack_preview/last.pth",
+ "level": 0.585,
+ "frames": 144,
+ "s1_after": {
+  "frames": 43,
+  "right": 1.0,
+  "wrong": 0.0,
+  "not_sure": 0.0,
+  "right_without_not_sure": 1.0,
+  "want": "GGG",
+  "votes": {
+   "GGG": 43
+  },
+  "px_per_mm": 2.04
+ },
+ "s1_before": {
+  "frames": 24,
+  "right": 1.0,
+  "wrong": 0.0,
+  "not_sure": 0.0,
+  "right_without_not_sure": 1.0,
+  "want": "GGG",
+  "votes": {
+   "GGG": 24
+  },
+  "px_per_mm": 2.04
+ },
+ "s2_after": {
+  "frames": 43,
+  "right": 1.0,
+  "wrong": 0.0,
+  "not_sure": 0.0,
+  "right_without_not_sure": 1.0,
+  "want": "RRR",
+  "votes": {
+   "RRR": 43
+  },
+  "px_per_mm": 3.0
+ },
+ "s2_before": {
+  "frames": 24,
+  "right": 1.0,
+  "wrong": 0.0,
+  "not_sure": 0.0,
+  "right_without_not_sure": 1.0,
+  "want": "RR",
+  "votes": {
+   "RR": 24
+  },
+  "px_per_mm": 3.0
+ }
+}

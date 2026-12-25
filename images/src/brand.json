@@ -1,0 +1,4 @@
+{"seed": 7, "note": "The how-it-works diagrams' grounds.",
+ "assets": [
+  {"kind": "ground", "name": "low", "size": [1600, 1200], "out": "images/src/assets/ground-low-1600x1200.png"},
+  {"kind": "ground", "name": "low", "size": [1080, 1350], "out": "images/src/assets/ground-low-1080x1350.png"}]}

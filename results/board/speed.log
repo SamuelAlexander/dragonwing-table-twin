@@ -1,0 +1,36 @@
+# IQ-9075, container qimsdk-python 2.1.0, 24 Dec 2026. UNTRAINED detector table_dry_w8a8.tflite, preview stack reader. Lines kept: results, delegate, errors.
+# Smoke grade: governor schedutil, SoC 49 to 50.5 C before the runs, boxes from truth.json while the detector runs for real.
+
+$ python3 scripts/board/check_source.py speed --clip data/film/late_chip_added_0034 --board data/table_dry_w8a8.tflite --stacks data/stack.onnx
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "speed", "grade": "smoke", "clip": "late_chip_added_0034", "frames": 512, "fps": 26.4, "ms_per_frame": {"wait for the source": 4.25, "engine: look": 17.85, "engine: ledger": 0.72, "engine: jpeg": 14.85, "in it: read_stacks": 2.52, "in it: hands": 14.97, "in it: publish": 0.16}, "perf": "1", "governor": ["schedutil"], "lost": {}}
+ <E> Failed to set powerConfig with error 0x32ce
+
+$ python3 scripts/board/check_source.py speed --clip data/film/honest_0032 --board data/table_dry_w8a8.tflite --stacks data/stack.onnx
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "speed", "grade": "smoke", "clip": "honest_0032", "frames": 473, "fps": 27.4, "ms_per_frame": {"wait for the source": 4.05, "engine: look": 17.46, "engine: ledger": 0.64, "engine: jpeg": 14.17, "in it: read_stacks": 2.5, "in it: hands": 14.59, "in it: publish": 0.09}, "perf": "1", "governor": ["schedutil"], "lost": {}}
+ <E> Failed to set powerConfig with error 0x32ce
+
+$ python3 scripts/board/check_source.py speed --clip data/film/late_chip_added_0034 --board data/table_dry_w8a8.tflite --stacks data/stack.onnx
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "speed", "grade": "smoke", "clip": "late_chip_added_0034", "frames": 512, "fps": 26.3, "ms_per_frame": {"wait for the source": 4.28, "engine: look": 17.93, "engine: ledger": 0.72, "engine: jpeg": 14.8, "in it: read_stacks": 2.53, "in it: hands": 15.05, "in it: publish": 0.15}, "perf": "1", "governor": ["schedutil"], "lost": {}}
+ <E> Failed to set powerConfig with error 0x32ce
+
+$ python3 scripts/board/check_source.py speed --clip data/film/honest_0032 --board data/table_dry_w8a8.tflite --stacks data/stack.onnx
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "speed", "grade": "smoke", "clip": "honest_0032", "frames": 473, "fps": 27.5, "ms_per_frame": {"wait for the source": 4.24, "engine: look": 17.28, "engine: ledger": 0.64, "engine: jpeg": 14.12, "in it: read_stacks": 2.5, "in it: hands": 14.42, "in it: publish": 0.09}, "perf": "1", "governor": ["schedutil"], "lost": {}}
+ <E> Failed to set powerConfig with error 0x32ce
+
+$ python3 scripts/board/check_source.py speed --clip data/film/late_chip_added_0034 --board data/table_dry_w8a8.tflite --stacks data/stack.onnx
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "speed", "grade": "smoke", "clip": "late_chip_added_0034", "frames": 512, "fps": 26.5, "ms_per_frame": {"wait for the source": 4.53, "engine: look": 17.43, "engine: ledger": 0.72, "engine: jpeg": 14.77, "in it: read_stacks": 2.5, "in it: hands": 14.58, "in it: publish": 0.15}, "perf": "1", "governor": ["schedutil"], "lost": {}}
+ <E> Failed to set powerConfig with error 0x32ce
+
+$ python3 scripts/board/check_source.py speed --clip data/film/honest_0032 --board data/table_dry_w8a8.tflite --stacks data/stack.onnx
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "speed", "grade": "smoke", "clip": "honest_0032", "frames": 473, "fps": 27.2, "ms_per_frame": {"wait for the source": 4.5, "engine: look": 17.32, "engine: ledger": 0.65, "engine: jpeg": 14.22, "in it: read_stacks": 2.52, "in it: hands": 14.41, "in it: publish": 0.09}, "perf": "1", "governor": ["schedutil"], "lost": {}}
+ <E> Failed to set powerConfig with error 0x32ce
+
+$ python3 scripts/board/check_source.py speed --clip data/film/late_chip_added_0034 --board data/table_dry_w8a8.tflite --stacks data/stack.onnx --perf 0
+VERBOSE: Replacing 312 out of 312 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+{"check": "speed", "grade": "smoke", "clip": "late_chip_added_0034", "frames": 512, "fps": 26.3, "ms_per_frame": {"wait for the source": 4.35, "engine: look": 17.86, "engine: ledger": 0.72, "engine: jpeg": 14.83, "in it: read_stacks": 2.55, "in it: hands": 14.96, "in it: publish": 0.16}, "perf": "0", "governor": ["schedutil"], "lost": {}}

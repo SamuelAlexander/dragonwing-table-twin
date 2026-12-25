@@ -1,0 +1,3179 @@
+{
+ "label": "rendered",
+ "command": "python scripts/score_rounds.py --go-on --rounds rounds/test2 --models runs --hands found --jobs 4 --commit 1c34357 --dump dump2 --out results/gates2/rounds_hands_found.json",
+ "git_commit": "1c34357",
+ "hands": "truth",
+ "models": "runs",
+ "device": "cpu",
+ "detector_conf": 0.4,
+ "detector": {
+  "path": "runs/s/last.pth",
+  "sha1": "46f20fcb0a4f00366de5caaca28806a706d64416",
+  "epoch": 14
+ },
+ "stack_reader": {
+  "path": "runs/stack/last.pth",
+  "sha1": "25d2705ada84dff64dd933988c111c0ecaadf9b4",
+  "epoch": null,
+  "level": 0.3
+ },
+ "from_dump": "runs/gates2/dump2",
+ "scored_by": {
+  "command": "python scripts/score_rounds.py --from-dump runs/gates2/dump2 --hands truth --commit 1c34357 --out results/gates2/rounds_hands_truth.json",
+  "git_commit": "1c34357"
+ },
+ "clips_found": 60,
+ "ledger_settings": {
+  "settle_s": 0.4,
+  "gone_s": 0.4,
+  "pay_s": 1.5,
+  "hold_s": 1.0,
+  "swap_s": 2.0,
+  "blind_s": 1.5,
+  "no_hand_s": 1.5,
+  "agree": 0.7,
+  "min_conf": 0.5,
+  "swap_mm": 35.0,
+  "same_mm": 15.0,
+  "hand_margin": 10.0
+ },
+ "match_window_s": 1.0,
+ "run_seconds": 7.7,
+ "summary": {
+  "clips": 60,
+  "failed_clips": [],
+  "cheat_rounds": 30,
+  "caught": 28,
+  "caught_percent": 93.33,
+  "by_cheat": {
+   "late_chip_added": {
+    "planted": 5,
+    "caught": 5,
+    "wrong_type_spot_or_time": 0,
+    "missed": 0
+   },
+   "late_chip_removed": {
+    "planted": 5,
+    "caught": 5,
+    "wrong_type_spot_or_time": 0,
+    "missed": 0
+   },
+   "card_swap": {
+    "planted": 5,
+    "caught": 4,
+    "wrong_type_spot_or_time": 0,
+    "missed": 1
+   },
+   "overpay": {
+    "planted": 5,
+    "caught": 5,
+    "wrong_type_spot_or_time": 0,
+    "missed": 0
+   },
+   "underpay": {
+    "planted": 5,
+    "caught": 5,
+    "wrong_type_spot_or_time": 0,
+    "missed": 0
+   },
+   "loss_not_collected": {
+    "planted": 5,
+    "caught": 4,
+    "wrong_type_spot_or_time": 0,
+    "missed": 1
+   }
+  },
+  "right_type_and_spot_but_over_1_s_off": 0,
+  "honest_rounds": 30,
+  "false_alerts": 0,
+  "honest_rounds_with_a_false_alert": 0,
+  "extra_alerts_in_caught_rounds": 0,
+  "rewind_error_s": {
+   "n": 28,
+   "median": 0.0,
+   "p95": 0.067,
+   "max": 0.667,
+   "earliest": -0.667,
+   "latest": 0.067,
+   "within_0.1_s": 26,
+   "within_0.2_s": 26
+  },
+  "alert_delay_s": {
+   "median": 1.07,
+   "max": 2.1
+  },
+  "within_0.2_s_percent": 92.86,
+  "reads": {
+   "settled_frames": 16673,
+   "corners": {
+    "n": 96099,
+    "right": 0.942,
+    "wrong": 0.0498,
+    "not_sure": 0.0061,
+    "missed": 0.0021,
+    "extra_reads": 134
+   },
+   "stacks": {
+    "n": 25441,
+    "right": 0.99,
+    "wrong": 0.0013,
+    "not_sure": 0.0087,
+    "missed": 0.0,
+    "extra_reads": 1
+   },
+   "stacks_side_blocked": {
+    "n": 246,
+    "right": 0.0569,
+    "wrong": 0.0732,
+    "not_sure": 0.8699,
+    "missed": 0.0
+   }
+  },
+  "marks": {
+   "caught": {
+    "mark": "at least 80 % of cheats caught with the right type and spot",
+    "count": 28,
+    "of": 30,
+    "passed": true
+   },
+   "false_alerts": {
+    "mark": "at most 1 false alert in 10 honest hands",
+    "count": 0,
+    "of": 30,
+    "passed": true
+   },
+   "rewind": {
+    "mark": "the rewind lands within 0.2 s for at least 90 % of the caught cheats",
+    "count": 26,
+    "of": 28,
+    "passed": true
+   }
+  }
+ },
+ "clips": [
+  {
+   "clip": "card_swap_6032",
+   "seed": 6032,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": 1,
+    "t_event": 9.1
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0333,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 1,
+     "t_event": 9.066666666666666,
+     "t_before": 7.966666666666667,
+     "t_raised": 11.033333333333333,
+     "detail": {
+      "object": "card",
+      "old": "JC",
+      "new": "KS"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 626,
+   "reads": {
+    "settled_frames": 235,
+    "corners": {
+     "n": 1141,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 101,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 0,
+     "right": null,
+     "wrong": null,
+     "not_sure": null,
+     "missed": null
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "card_swap_6038",
+   "seed": 6038,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": 2,
+    "t_event": 18.2
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 2,
+     "t_event": 18.2,
+     "t_before": 17.466666666666665,
+     "t_raised": 20.166666666666668,
+     "detail": {
+      "object": "card",
+      "old": "AH",
+      "new": "8H"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1164,
+   "reads": {
+    "settled_frames": 298,
+    "corners": {
+     "n": 2019,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 781,
+     "right": 0.9898,
+     "wrong": 0.0,
+     "not_sure": 0.0102,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 8,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.3
+  },
+  {
+   "clip": "card_swap_6044",
+   "seed": 6044,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": 3,
+    "t_event": 14.2
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": 3,
+     "t_event": 14.2,
+     "t_before": 13.1,
+     "t_raised": 16.166666666666668,
+     "detail": {
+      "object": "card",
+      "old": "4C",
+      "new": "JS"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 980,
+   "reads": {
+    "settled_frames": 249,
+    "corners": {
+     "n": 1462,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 481,
+     "right": 0.9834,
+     "wrong": 0.0021,
+     "not_sure": 0.0146,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 9,
+     "right": 0.2222,
+     "wrong": 0.0,
+     "not_sure": 0.7778,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "card_swap_6050",
+   "seed": 6050,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": 1,
+    "t_event": 12.9
+   },
+   "verdict": "missed",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     3,
+     15.03,
+     "the bet went away, but the cards are not sure"
+    ],
+    [
+     3,
+     16.73,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 840,
+   "reads": {
+    "settled_frames": 286,
+    "corners": {
+     "n": 1300,
+     "right": 0.6931,
+     "wrong": 0.2562,
+     "not_sure": 0.0185,
+     "missed": 0.0323,
+     "extra_reads": 5
+    },
+    "stacks": {
+     "n": 211,
+     "right": 0.9953,
+     "wrong": 0.0,
+     "not_sure": 0.0047,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "card_swap_6056",
+   "seed": 6056,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "card_swap",
+    "expected_alert": "card_swap",
+    "spot": "dealer",
+    "t_event": 9.5
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "card_swap",
+     "spot": "dealer",
+     "t_event": 9.5,
+     "t_before": 8.9,
+     "t_raised": 11.466666666666667,
+     "detail": {
+      "object": "card",
+      "old": "8D",
+      "new": "4D"
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 606,
+   "reads": {
+    "settled_frames": 249,
+    "corners": {
+     "n": 1394,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 37,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 0,
+     "right": null,
+     "wrong": null,
+     "not_sure": null,
+     "missed": null
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6000",
+   "seed": 6000,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1044,
+   "reads": {
+    "settled_frames": 256,
+    "corners": {
+     "n": 1423,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 529,
+     "right": 0.983,
+     "wrong": 0.0019,
+     "not_sure": 0.0151,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 9,
+     "right": 0.1111,
+     "wrong": 0.1111,
+     "not_sure": 0.7778,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6001",
+   "seed": 6001,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 973,
+   "reads": {
+    "settled_frames": 267,
+    "corners": {
+     "n": 1581,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 391,
+     "right": 0.9872,
+     "wrong": 0.0,
+     "not_sure": 0.0128,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6002",
+   "seed": 6002,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 550,
+   "reads": {
+    "settled_frames": 217,
+    "corners": {
+     "n": 834,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 51,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 0,
+     "right": null,
+     "wrong": null,
+     "not_sure": null,
+     "missed": null
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6003",
+   "seed": 6003,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 536,
+   "reads": {
+    "settled_frames": 197,
+    "corners": {
+     "n": 661,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 61,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6004",
+   "seed": 6004,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1118,
+   "reads": {
+    "settled_frames": 332,
+    "corners": {
+     "n": 2226,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 669,
+     "right": 0.991,
+     "wrong": 0.0015,
+     "not_sure": 0.0075,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.0,
+     "wrong": 0.1667,
+     "not_sure": 0.8333,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6005",
+   "seed": 6005,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 668,
+   "reads": {
+    "settled_frames": 301,
+    "corners": {
+     "n": 1184,
+     "right": 0.6014,
+     "wrong": 0.3986,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 327,
+     "right": 0.9847,
+     "wrong": 0.0031,
+     "not_sure": 0.0122,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6006",
+   "seed": 6006,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 814,
+   "reads": {
+    "settled_frames": 219,
+    "corners": {
+     "n": 780,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 414,
+     "right": 0.9879,
+     "wrong": 0.0,
+     "not_sure": 0.0121,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6007",
+   "seed": 6007,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 891,
+   "reads": {
+    "settled_frames": 302,
+    "corners": {
+     "n": 1266,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 396,
+     "right": 0.9848,
+     "wrong": 0.0025,
+     "not_sure": 0.0126,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6008",
+   "seed": 6008,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 784,
+   "reads": {
+    "settled_frames": 311,
+    "corners": {
+     "n": 1151,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 224,
+     "right": 0.9911,
+     "wrong": 0.0,
+     "not_sure": 0.0089,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6009",
+   "seed": 6009,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1115,
+   "reads": {
+    "settled_frames": 346,
+    "corners": {
+     "n": 2725,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 616,
+     "right": 0.9886,
+     "wrong": 0.0032,
+     "not_sure": 0.0081,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6010",
+   "seed": 6010,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 800,
+   "reads": {
+    "settled_frames": 284,
+    "corners": {
+     "n": 1688,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 285,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 0,
+     "right": null,
+     "wrong": null,
+     "not_sure": null,
+     "missed": null
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6011",
+   "seed": 6011,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 993,
+   "reads": {
+    "settled_frames": 297,
+    "corners": {
+     "n": 2587,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 784,
+     "right": 0.9936,
+     "wrong": 0.0,
+     "not_sure": 0.0064,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6012",
+   "seed": 6012,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 695,
+   "reads": {
+    "settled_frames": 312,
+    "corners": {
+     "n": 1296,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 281,
+     "right": 0.9822,
+     "wrong": 0.0071,
+     "not_sure": 0.0107,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.4,
+     "not_sure": 0.6,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6013",
+   "seed": 6013,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1022,
+   "reads": {
+    "settled_frames": 296,
+    "corners": {
+     "n": 2628,
+     "right": 0.6728,
+     "wrong": 0.2884,
+     "not_sure": 0.0354,
+     "missed": 0.0034,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 765,
+     "right": 0.9948,
+     "wrong": 0.0013,
+     "not_sure": 0.0039,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.25,
+     "wrong": 0.0,
+     "not_sure": 0.75,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6014",
+   "seed": 6014,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 811,
+   "reads": {
+    "settled_frames": 315,
+    "corners": {
+     "n": 1941,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 510,
+     "right": 0.9941,
+     "wrong": 0.0,
+     "not_sure": 0.0059,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6015",
+   "seed": 6015,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 600,
+   "reads": {
+    "settled_frames": 265,
+    "corners": {
+     "n": 798,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 350,
+     "right": 0.9857,
+     "wrong": 0.0029,
+     "not_sure": 0.0114,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6016",
+   "seed": 6016,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 808,
+   "reads": {
+    "settled_frames": 284,
+    "corners": {
+     "n": 1201,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 236,
+     "right": 0.9958,
+     "wrong": 0.0042,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 0,
+     "right": null,
+     "wrong": null,
+     "not_sure": null,
+     "missed": null
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6017",
+   "seed": 6017,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 774,
+   "reads": {
+    "settled_frames": 262,
+    "corners": {
+     "n": 1528,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 377,
+     "right": 0.992,
+     "wrong": 0.0,
+     "not_sure": 0.008,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6018",
+   "seed": 6018,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     3,
+     31.6,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 1033,
+   "reads": {
+    "settled_frames": 285,
+    "corners": {
+     "n": 2964,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 492,
+     "right": 0.9939,
+     "wrong": 0.0,
+     "not_sure": 0.0061,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6019",
+   "seed": 6019,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 948,
+   "reads": {
+    "settled_frames": 258,
+    "corners": {
+     "n": 1445,
+     "right": 0.7218,
+     "wrong": 0.2782,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 548,
+     "right": 0.9836,
+     "wrong": 0.0018,
+     "not_sure": 0.0146,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 8,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6020",
+   "seed": 6020,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 755,
+   "reads": {
+    "settled_frames": 251,
+    "corners": {
+     "n": 1402,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 128,
+     "right": 0.9766,
+     "wrong": 0.0,
+     "not_sure": 0.0234,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6021",
+   "seed": 6021,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 878,
+   "reads": {
+    "settled_frames": 271,
+    "corners": {
+     "n": 1554,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 399,
+     "right": 0.9875,
+     "wrong": 0.0025,
+     "not_sure": 0.01,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.1667,
+     "wrong": 0.1667,
+     "not_sure": 0.6667,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6022",
+   "seed": 6022,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 689,
+   "reads": {
+    "settled_frames": 323,
+    "corners": {
+     "n": 1379,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 300,
+     "right": 0.9833,
+     "wrong": 0.0067,
+     "not_sure": 0.01,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6023",
+   "seed": 6023,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 734,
+   "reads": {
+    "settled_frames": 226,
+    "corners": {
+     "n": 864,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 180,
+     "right": 0.9944,
+     "wrong": 0.0,
+     "not_sure": 0.0056,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6024",
+   "seed": 6024,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 628,
+   "reads": {
+    "settled_frames": 254,
+    "corners": {
+     "n": 1129,
+     "right": 0.4916,
+     "wrong": 0.5013,
+     "not_sure": 0.0053,
+     "missed": 0.0018,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 300,
+     "right": 0.9867,
+     "wrong": 0.0,
+     "not_sure": 0.0133,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6025",
+   "seed": 6025,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 702,
+   "reads": {
+    "settled_frames": 240,
+    "corners": {
+     "n": 1363,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 305,
+     "right": 0.9836,
+     "wrong": 0.0,
+     "not_sure": 0.0164,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6026",
+   "seed": 6026,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 892,
+   "reads": {
+    "settled_frames": 251,
+    "corners": {
+     "n": 1871,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 329,
+     "right": 0.997,
+     "wrong": 0.003,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 1.0,
+     "not_sure": 0.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "honest_6027",
+   "seed": 6027,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 872,
+   "reads": {
+    "settled_frames": 268,
+    "corners": {
+     "n": 1902,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 847,
+     "right": 0.9929,
+     "wrong": 0.0,
+     "not_sure": 0.0071,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6028",
+   "seed": 6028,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1045,
+   "reads": {
+    "settled_frames": 258,
+    "corners": {
+     "n": 2371,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 448,
+     "right": 0.9888,
+     "wrong": 0.0,
+     "not_sure": 0.0112,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "honest_6029",
+   "seed": 6029,
+   "data": "rendered",
+   "cheat": null,
+   "verdict": "honest",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1031,
+   "reads": {
+    "settled_frames": 288,
+    "corners": {
+     "n": 2313,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 515,
+     "right": 0.9903,
+     "wrong": 0.0019,
+     "not_sure": 0.0078,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "late_chip_added_6030",
+   "seed": 6030,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 3,
+    "t_event": 14.8
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0333,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 3,
+     "t_event": 14.833333333333334,
+     "t_before": 14.8,
+     "t_raised": 15.8,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green"
+      ],
+      "new": [
+       "green",
+       "red"
+      ],
+      "old_value": 25,
+      "new_value": 30
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 948,
+   "reads": {
+    "settled_frames": 249,
+    "corners": {
+     "n": 1506,
+     "right": 0.7795,
+     "wrong": 0.1129,
+     "not_sure": 0.0916,
+     "missed": 0.0159,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 621,
+     "right": 0.9887,
+     "wrong": 0.0032,
+     "not_sure": 0.0081,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 8,
+     "right": 0.25,
+     "wrong": 0.25,
+     "not_sure": 0.5,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "late_chip_added_6036",
+   "seed": 6036,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 2,
+    "t_event": 20.56667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 2,
+     "t_event": 20.566666666666666,
+     "t_before": 19.966666666666665,
+     "t_raised": 21.533333333333335,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green"
+      ],
+      "new": [
+       "green",
+       "green",
+       "green"
+      ],
+      "old_value": 50,
+      "new_value": 75
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 888,
+   "reads": {
+    "settled_frames": 289,
+    "corners": {
+     "n": 958,
+     "right": 0.7766,
+     "wrong": 0.214,
+     "not_sure": 0.0094,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 211,
+     "right": 0.9858,
+     "wrong": 0.0,
+     "not_sure": 0.0142,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "late_chip_added_6042",
+   "seed": 6042,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 3,
+    "t_event": 19.2
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 3,
+     "t_event": 19.2,
+     "t_before": 19.166666666666668,
+     "t_raised": 20.166666666666668,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "red"
+      ],
+      "new": [
+       "black",
+       "red"
+      ],
+      "old_value": 5,
+      "new_value": 105
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1230,
+   "reads": {
+    "settled_frames": 417,
+    "corners": {
+     "n": 3514,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 1029,
+     "right": 0.9893,
+     "wrong": 0.001,
+     "not_sure": 0.0097,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 11,
+     "right": 0.0,
+     "wrong": 0.0909,
+     "not_sure": 0.9091,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "late_chip_added_6048",
+   "seed": 6048,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 1,
+    "t_event": 15.8
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.6667,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 1,
+     "t_event": 15.133333333333333,
+     "t_before": 15.033333333333333,
+     "t_raised": 16.7,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green"
+      ],
+      "new": [
+       "green",
+       "green"
+      ],
+      "old_value": 25,
+      "new_value": 50
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1100,
+   "reads": {
+    "settled_frames": 293,
+    "corners": {
+     "n": 2276,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 778,
+     "right": 0.9949,
+     "wrong": 0.0,
+     "not_sure": 0.0051,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "late_chip_added_6054",
+   "seed": 6054,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_added",
+    "expected_alert": "late_bet",
+    "spot": 3,
+    "t_event": 7.43333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 3,
+     "t_event": 7.433333333333334,
+     "t_before": 6.7,
+     "t_raised": 8.4,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green",
+       "green",
+       "green"
+      ],
+      "new": [
+       "green",
+       "green",
+       "green",
+       "green",
+       "red"
+      ],
+      "old_value": 100,
+      "new_value": 105
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 552,
+   "reads": {
+    "settled_frames": 206,
+    "corners": {
+     "n": 848,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 63,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 0,
+     "right": null,
+     "wrong": null,
+     "not_sure": null,
+     "missed": null
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "late_chip_removed_6031",
+   "seed": 6031,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 3,
+    "t_event": 7.4
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 3,
+     "t_event": 7.4,
+     "t_before": 6.833333333333333,
+     "t_raised": 8.366666666666667,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green",
+       "green"
+      ],
+      "new": [],
+      "old_value": 75,
+      "new_value": 0
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 550,
+   "reads": {
+    "settled_frames": 298,
+    "corners": {
+     "n": 929,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 46,
+     "right": 0.9348,
+     "wrong": 0.0435,
+     "not_sure": 0.0217,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.5,
+     "not_sure": 0.5,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "clip": "late_chip_removed_6037",
+   "seed": 6037,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 3,
+    "t_event": 8.86667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 3,
+     "t_event": 8.866666666666667,
+     "t_before": 8.066666666666666,
+     "t_raised": 9.833333333333334,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green",
+       "green",
+       "green"
+      ],
+      "new": [
+       "green",
+       "green",
+       "green"
+      ],
+      "old_value": 100,
+      "new_value": 75
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 910,
+   "reads": {
+    "settled_frames": 290,
+    "corners": {
+     "n": 1971,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 291,
+     "right": 0.9828,
+     "wrong": 0.0069,
+     "not_sure": 0.0103,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.25,
+     "not_sure": 0.75,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "late_chip_removed_6043",
+   "seed": 6043,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 2,
+    "t_event": 6.93333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0333,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 2,
+     "t_event": 6.966666666666667,
+     "t_before": 6.266666666666667,
+     "t_raised": 7.933333333333334,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "red",
+       "red",
+       "red",
+       "red"
+      ],
+      "new": [
+       "red",
+       "red"
+      ],
+      "old_value": 20,
+      "new_value": 10
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1208,
+   "reads": {
+    "settled_frames": 349,
+    "corners": {
+     "n": 3537,
+     "right": 0.7246,
+     "wrong": 0.2666,
+     "not_sure": 0.0071,
+     "missed": 0.0017,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 1030,
+     "right": 0.9922,
+     "wrong": 0.001,
+     "not_sure": 0.0068,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 8,
+     "right": 0.0,
+     "wrong": 0.125,
+     "not_sure": 0.875,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "late_chip_removed_6049",
+   "seed": 6049,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 2,
+    "t_event": 6.7
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 2,
+     "t_event": 6.7,
+     "t_before": 5.866666666666666,
+     "t_raised": 7.666666666666667,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green"
+      ],
+      "new": [
+       "green"
+      ],
+      "old_value": 50,
+      "new_value": 25
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 709,
+   "reads": {
+    "settled_frames": 312,
+    "corners": {
+     "n": 1857,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 420,
+     "right": 0.9952,
+     "wrong": 0.0024,
+     "not_sure": 0.0024,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.5,
+     "not_sure": 0.5,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "late_chip_removed_6055",
+   "seed": 6055,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "late_chip_removed",
+    "expected_alert": "late_bet",
+    "spot": 3,
+    "t_event": 14.36667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.6333,
+   "alerts": [
+    {
+     "type": "late_bet",
+     "spot": 3,
+     "t_event": 13.733333333333333,
+     "t_before": 13.666666666666666,
+     "t_raised": 15.266666666666667,
+     "detail": {
+      "object": "bet",
+      "old": [
+       "green",
+       "green",
+       "green"
+      ],
+      "new": [
+       "green"
+      ],
+      "old_value": 75,
+      "new_value": 25
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 905,
+   "reads": {
+    "settled_frames": 335,
+    "corners": {
+     "n": 1811,
+     "right": 0.7951,
+     "wrong": 0.1618,
+     "not_sure": 0.0293,
+     "missed": 0.0138,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 224,
+     "right": 0.9911,
+     "wrong": 0.0,
+     "not_sure": 0.0089,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "loss_not_collected_6035",
+   "seed": 6035,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 23.43333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0667,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 23.5,
+     "t_before": 23.466666666666665,
+     "t_raised": 24.5,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 948,
+   "reads": {
+    "settled_frames": 266,
+    "corners": {
+     "n": 1566,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 737,
+     "right": 0.9891,
+     "wrong": 0.0014,
+     "not_sure": 0.0095,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 7,
+     "right": 0.0,
+     "wrong": 0.1429,
+     "not_sure": 0.8571,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "loss_not_collected_6041",
+   "seed": 6041,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 3,
+    "t_event": 21.46667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 21.466666666666665,
+     "t_before": 21.2,
+     "t_raised": 22.466666666666665,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 801,
+   "reads": {
+    "settled_frames": 221,
+    "corners": {
+     "n": 865,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 358,
+     "right": 0.986,
+     "wrong": 0.0028,
+     "not_sure": 0.0112,
+     "missed": 0.0,
+     "extra_reads": 1
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.2,
+     "not_sure": 0.8,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "loss_not_collected_6047",
+   "seed": 6047,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 3,
+    "t_event": 14.76667
+   },
+   "verdict": "missed",
+   "rewind_error_s": null,
+   "alerts": [],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     3,
+     16.3,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 591,
+   "reads": {
+    "settled_frames": 249,
+    "corners": {
+     "n": 794,
+     "right": 0.5189,
+     "wrong": 0.2343,
+     "not_sure": 0.131,
+     "missed": 0.1159,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 181,
+     "right": 0.9779,
+     "wrong": 0.0,
+     "not_sure": 0.0221,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 3,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "clip": "loss_not_collected_6053",
+   "seed": 6053,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 12.2
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0667,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 12.266666666666667,
+     "t_before": 12.233333333333333,
+     "t_raised": 13.266666666666667,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 506,
+   "reads": {
+    "settled_frames": 228,
+    "corners": {
+     "n": 737,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 163,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "clip": "loss_not_collected_6059",
+   "seed": 6059,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "loss_not_collected",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 26.76667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 26.766666666666666,
+     "t_before": 26.466666666666665,
+     "t_raised": 27.766666666666666,
+     "detail": {
+      "object": "bet",
+      "problem": "lost bet not collected",
+      "result": "lose",
+      "paid": 0,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1099,
+   "reads": {
+    "settled_frames": 326,
+    "corners": {
+     "n": 2253,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 858,
+     "right": 0.9953,
+     "wrong": 0.0012,
+     "not_sure": 0.0035,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.2,
+     "wrong": 0.2,
+     "not_sure": 0.6,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "overpay_6033",
+   "seed": 6033,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 20.46667
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0333,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 20.5,
+     "t_before": 19.9,
+     "t_raised": 22.366666666666667,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 120,
+      "expected": [
+       20
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 970,
+   "reads": {
+    "settled_frames": 294,
+    "corners": {
+     "n": 2114,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 571,
+     "right": 0.9947,
+     "wrong": 0.0,
+     "not_sure": 0.0053,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 2,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "overpay_6039",
+   "seed": 6039,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 17.26667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 17.266666666666666,
+     "t_before": 16.633333333333333,
+     "t_raised": 19.166666666666668,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 30,
+      "expected": [
+       25
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [
+    [
+     2,
+     27.93,
+     "the result could not be checked: the cards or the bet are not sure"
+    ]
+   ],
+   "frames": 1070,
+   "reads": {
+    "settled_frames": 262,
+    "corners": {
+     "n": 2003,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 921,
+     "right": 0.9924,
+     "wrong": 0.0011,
+     "not_sure": 0.0065,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 6,
+     "right": 0.0,
+     "wrong": 0.1667,
+     "not_sure": 0.8333,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "overpay_6045",
+   "seed": 6045,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 11.36667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 11.366666666666667,
+     "t_before": 10.766666666666667,
+     "t_raised": 13.266666666666667,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 30,
+      "expected": [
+       25
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 616,
+   "reads": {
+    "settled_frames": 264,
+    "corners": {
+     "n": 901,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 286,
+     "right": 0.9825,
+     "wrong": 0.0,
+     "not_sure": 0.0175,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "overpay_6051",
+   "seed": 6051,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 13.93333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 13.933333333333334,
+     "t_before": 13.266666666666667,
+     "t_raised": 15.8,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 55,
+      "expected": [
+       50
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 696,
+   "reads": {
+    "settled_frames": 288,
+    "corners": {
+     "n": 1177,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 248,
+     "right": 0.9798,
+     "wrong": 0.0,
+     "not_sure": 0.0202,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "overpay_6057",
+   "seed": 6057,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "overpay",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 18.43333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 18.433333333333334,
+     "t_before": 17.766666666666666,
+     "t_raised": 20.3,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "win",
+      "paid": 10,
+      "expected": [
+       5
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 982,
+   "reads": {
+    "settled_frames": 335,
+    "corners": {
+     "n": 2237,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 686,
+     "right": 0.9883,
+     "wrong": 0.0,
+     "not_sure": 0.0117,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 8,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "underpay_6034",
+   "seed": 6034,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 3,
+    "t_event": 13.83333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 3,
+     "t_event": 13.833333333333334,
+     "t_before": 13.266666666666667,
+     "t_raised": 15.933333333333334,
+     "detail": {
+      "object": "payout",
+      "problem": "overpaid",
+      "result": "push",
+      "paid": 175,
+      "expected": [
+       0
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 670,
+   "reads": {
+    "settled_frames": 283,
+    "corners": {
+     "n": 1337,
+     "right": 0.555,
+     "wrong": 0.3448,
+     "not_sure": 0.098,
+     "missed": 0.0022,
+     "extra_reads": 129
+    },
+    "stacks": {
+     "n": 386,
+     "right": 0.9974,
+     "wrong": 0.0,
+     "not_sure": 0.0026,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 1,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "underpay_6040",
+   "seed": 6040,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 19.93333
+   },
+   "verdict": "caught",
+   "rewind_error_s": 0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 19.933333333333334,
+     "t_before": 19.366666666666667,
+     "t_raised": 21.8,
+     "detail": {
+      "object": "payout",
+      "problem": "underpaid",
+      "result": "win",
+      "paid": 20,
+      "expected": [
+       25
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 977,
+   "reads": {
+    "settled_frames": 300,
+    "corners": {
+     "n": 1742,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 577,
+     "right": 0.9879,
+     "wrong": 0.0017,
+     "not_sure": 0.0104,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 8,
+     "right": 0.125,
+     "wrong": 0.125,
+     "not_sure": 0.75,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "underpay_6046",
+   "seed": 6046,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 10.56667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 10.566666666666666,
+     "t_before": 9.966666666666667,
+     "t_raised": 12.433333333333334,
+     "detail": {
+      "object": "payout",
+      "problem": "underpaid",
+      "result": "win",
+      "paid": 15,
+      "expected": [
+       20
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 580,
+   "reads": {
+    "settled_frames": 223,
+    "corners": {
+     "n": 733,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 213,
+     "right": 0.9812,
+     "wrong": 0.0047,
+     "not_sure": 0.0141,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.25,
+     "wrong": 0.0,
+     "not_sure": 0.75,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.1
+  },
+  {
+   "clip": "underpay_6052",
+   "seed": 6052,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 1,
+    "t_event": 26.86667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 1,
+     "t_event": 26.866666666666667,
+     "t_before": 26.4,
+     "t_raised": 27.866666666666667,
+     "detail": {
+      "object": "payout",
+      "problem": "not paid",
+      "result": "win",
+      "paid": 0,
+      "expected": [
+       100
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 1031,
+   "reads": {
+    "settled_frames": 310,
+    "corners": {
+     "n": 2443,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 631,
+     "right": 0.9921,
+     "wrong": 0.0016,
+     "not_sure": 0.0063,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 4,
+     "right": 0.0,
+     "wrong": 0.0,
+     "not_sure": 1.0,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "clip": "underpay_6058",
+   "seed": 6058,
+   "data": "rendered",
+   "cheat": {
+    "cheat": "underpay",
+    "expected_alert": "wrong_payout",
+    "spot": 2,
+    "t_event": 9.86667
+   },
+   "verdict": "caught",
+   "rewind_error_s": -0.0,
+   "alerts": [
+    {
+     "type": "wrong_payout",
+     "spot": 2,
+     "t_event": 9.866666666666667,
+     "t_before": 9.2,
+     "t_raised": 11.766666666666667,
+     "detail": {
+      "object": "payout",
+      "problem": "underpaid",
+      "result": "blackjack",
+      "paid": 5,
+      "expected": [
+       30
+      ]
+     }
+    }
+   ],
+   "extra_alerts": 0,
+   "notes": [],
+   "frames": 559,
+   "reads": {
+    "settled_frames": 233,
+    "corners": {
+     "n": 619,
+     "right": 1.0,
+     "wrong": 0.0,
+     "not_sure": 0.0,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks": {
+     "n": 244,
+     "right": 0.9836,
+     "wrong": 0.0,
+     "not_sure": 0.0164,
+     "missed": 0.0,
+     "extra_reads": 0
+    },
+    "stacks_side_blocked": {
+     "n": 5,
+     "right": 0.2,
+     "wrong": 0.0,
+     "not_sure": 0.8,
+     "missed": 0.0
+    }
+   },
+   "seconds": 0.0
+  }
+ ]
+}
